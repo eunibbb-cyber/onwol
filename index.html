@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1426">
 <title>온월 (ONWOL) — 새벽 사주·타로 | 재회운·이혼 고민·2027 대운 1:1 상담</title>
-<meta name="description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 웹 1:1 채팅과 텔레그램 봇으로 2,900원부터.">
+<meta name="description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 텔레그램 1:1 상담으로 2,900원부터.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="온월 (ONWOL)">
 <meta property="og:title" content="온월 (ONWOL) — 새벽 사주·타로 | 재회운·이혼 고민·2027 대운 1:1 상담">
-<meta property="og:description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 웹 1:1 채팅과 텔레그램 봇으로 2,900원부터.">
+<meta property="og:description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 텔레그램 1:1 상담으로 2,900원부터.">
 <meta property="og:url" content="https://eunibbb-cyber.github.io/onwol/">
 <meta property="og:image" content="https://eunibbb-cyber.github.io/onwol/onwol_profile_icon.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="온월 (ONWOL) — 새벽 사주·타로 | 재회운·이혼 고민·2027 대운 1:1 상담">
-<meta name="twitter:description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 웹 1:1 채팅과 텔레그램 봇으로 2,900원부터.">
+<meta name="twitter:description" content="잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 텔레그램 1:1 상담으로 2,900원부터.">
 <meta name="twitter:image" content="https://eunibbb-cyber.github.io/onwol/onwol_profile_icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1426'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23e6bb73' stroke-width='3'/%3E%3Ccircle cx='38' cy='27' r='13' fill='%230b1426'/%3E%3Ccircle cx='42' cy='24' r='2.4' fill='%23e6bb73'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,29 +23,19 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
 <!-- =====================================================================
-     [설정 CONFIG] — 신회장님이 직접 채울 값 (모두 빈 플레이스홀더입니다)
-     ※ 비워 두면 페이지가 알아서 "미리보기 모드(실제 접수 저장 안 됨)"로
-       안전하게 동작합니다. 가짜 토큰·계좌·URL 을 절대 적지 마세요.
-     ① 웹 1:1 채팅 실서버: SUPABASE_URL / SUPABASE_ANON_KEY
-        (Supabase Project Settings > API 의 URL 과 anon public key.
-         service_role 키는 절대 여기 넣지 마세요 — 브라우저에 노출됩니다!)
-     ② 텔레그램 봇: TELEGRAM_BOT_URL (예: t.me/<봇아이디> 형식의 실제 봇 링크)
-     ③ 국내 입금: PAY_LINK / PAY_BANK_TEXT / SUB_PAY_LINK(정기결제 링크)
-     ④ 해외 결제(USD): GLOBAL_PAY_LINK / GLOBAL_SUB_LINK(구독 링크)
-     ⑤ SERVICE_HOURS : 운영 시간 안내 (예: "매일 10:00 ~ 22:00 (KST)")
-     (구) OPENCHAT_URL 은 사용하지 않습니다 — 웹 1:1 + 텔레그램 구조로 개편됨.
+     [설정 CONFIG] — 온월(ONWOL) 텔레그램 1:1 상담 연결 값
+     ① 텔레그램 봇: TELEGRAM_BOT_URL (t.me/<봇아이디>)
+     ② 국내 입금: PAY_BANK_TEXT (KO 화면에 표시되는 입금 계좌)
+     ③ 해외 결제(USD): GLOBAL_PAY_LINK (Buy Me a Coffee) / GLOBAL_SUB_LINK (구독)
+     ④ SERVICE_HOURS : 운영 시간 안내 (비워 두면 기본 문구 표시)
      ===================================================================== -->
 <script>
 const CONFIG = {
-  SUPABASE_URL: "",        // 예: "https://<프로젝트>.supabase.co"
-  SUPABASE_ANON_KEY: "",   // anon public key (공개돼도 되는 키)
-  TELEGRAM_BOT_URL: "https://t.me/onwol_saju_bot",    // 예: "https://t.me/<봇아이디>"
-  PAY_LINK: "",            // 국내 송금 링크 (단건)
-  PAY_BANK_TEXT: "하나은행 10391069692107 (예금주: 신은희)",       // 국내 입금 계좌 문구 (실제 계좌일 때만)
-  GLOBAL_PAY_LINK: "https://buymeacoffee.com/onwol",     // 해외 결제 링크 (PayPal / Ko-fi / Buy Me a Coffee / Stripe Payment Link)
-  SUB_PAY_LINK: "",        // 국내 구독 정기결제 링크 (월간/연간)
-  GLOBAL_SUB_LINK: "https://buymeacoffee.com/onwol/membership",     // 해외 구독 링크 (Ko-fi / Stripe / PayPal Subscription)
-  SERVICE_HOURS: ""        // 예: "매일 10:00 ~ 22:00 (KST)"
+  TELEGRAM_BOT_URL: "https://t.me/onwol_saju_bot",
+  PAY_BANK_TEXT: "하나은행 10391069692107 (예금주: 신은희)",
+  GLOBAL_PAY_LINK: "https://buymeacoffee.com/onwol",
+  GLOBAL_SUB_LINK: "https://buymeacoffee.com/onwol/membership",
+  SERVICE_HOURS: ""
 };
 </script>
 
@@ -101,19 +91,6 @@ a{color:inherit;text-decoration:none}
 .wrap{width:min(100% - 36px, 1020px);margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 [hidden]{display:none !important}
-
-/* ---------- 준비 중 안내 배너 (Supabase 미연결 시) ---------- */
-.setup-notice{
-  display:none;
-  align-items:center;justify-content:center;gap:8px;
-  padding:9px 14px;
-  text-align:center;
-  font-size:12.5px;letter-spacing:-.01em;color:#2a1b04;
-  background:linear-gradient(90deg,#f0c97a,#f6dca6);
-  font-weight:700;line-height:1.45;
-}
-.setup-notice .dot{width:7px;height:7px;border-radius:50%;background:#7a4b00;flex:none}
-body:not(.is-live) .setup-notice{display:flex}
 
 /* ---------- HERO ---------- */
 .hero{
@@ -370,7 +347,7 @@ section{padding:52px 0 8px}
 .step p{margin:0;font-size:13.5px;color:var(--muted)}
 .step p b{color:var(--gold-light)}
 
-/* ---------- 웹 1:1 상담 채팅 패널 ---------- */
+/* ---------- 채팅 패널 · 텔레그램 상담 카드 ---------- */
 .chat-panel{
   border-radius:24px;overflow:hidden;
   border:1px solid rgba(230,187,115,.34);
@@ -391,18 +368,7 @@ section{padding:52px 0 8px}
   margin-left:auto;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;
   white-space:nowrap;border:1px solid var(--line-soft);color:var(--muted);
 }
-.chat-badge.demo{background:rgba(255,207,122,.14);color:#ffe2ae;border-color:rgba(255,207,122,.4)}
-.chat-badge.live{background:rgba(127,214,165,.14);color:#b9efd0;border-color:rgba(127,214,165,.45)}
-.mode-banner{
-  padding:10px 16px;font-size:12.5px;line-height:1.55;font-weight:700;
-  border-bottom:1px solid var(--line-soft);
-}
-.mode-banner.demo{background:rgba(255,207,122,.13);color:#ffe2ae}
-.mode-banner.live{background:rgba(127,214,165,.12);color:#b9efd0}
-.chat-log{
-  padding:16px 14px;display:flex;flex-direction:column;gap:10px;
-  max-height:420px;overflow-y:auto;border-bottom:1px solid var(--line-soft);
-}
+.chat-badge.tg{background:rgba(120,170,255,.14);color:#cfe0ff;border-color:rgba(120,170,255,.42)}
 .bubble{max-width:88%;padding:13px 15px;border-radius:18px;font-size:14.5px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
 .bubble.client{
   align-self:flex-end;border-bottom-right-radius:6px;
@@ -424,10 +390,6 @@ section{padding:52px 0 8px}
 .bubble .q-label{display:block;font-size:11px;font-weight:800;opacity:.65;margin-bottom:4px;letter-spacing:.04em}
 .bubble.bot .sign{display:block;margin-top:10px;font-size:12px;color:var(--muted-2)}
 
-.chat-form{padding:18px 16px 14px}
-.chat-form.is-hidden{display:none}
-.chat-form fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}
-.chat-form legend{padding:0;margin-bottom:10px;font-size:13px;font-weight:800;color:var(--gold-light);letter-spacing:.02em}
 .chips{display:grid;gap:8px;grid-template-columns:1fr}
 .chip{position:relative;display:block;cursor:pointer}
 .chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
@@ -447,50 +409,6 @@ section{padding:52px 0 8px}
 }
 .chip input:focus-visible + .chip-body{outline:2px solid var(--gold-light);outline-offset:2px}
 
-.field{margin-bottom:14px}
-.field label.flabel{display:block;font-size:13px;font-weight:800;color:var(--gold-light);margin-bottom:7px;line-height:1.45}
-.field label.flabel span{color:var(--muted-2);font-weight:600}
-.input, select.input{
-  width:100%;min-height:50px;padding:12px 14px;border-radius:13px;
-  border:1px solid var(--line-soft);background:rgba(7,13,26,.55);
-  color:var(--ink);font:inherit;font-size:15.5px;
-  outline:none;appearance:none;-webkit-appearance:none;
-}
-.input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(230,187,115,.18)}
-.input::placeholder{color:#66718a}
-select.input{
-  background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);
-  background-position:calc(100% - 18px) 22px, calc(100% - 13px) 22px;
-  background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:34px;
-}
-select.input option{background:#101c33;color:var(--ink)}
-.field-row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:14px}
-.field-row .field{margin-bottom:0}
-.field-row .field .flabel{margin-bottom:7px}
-.check{display:inline-flex;align-items:flex-start;gap:9px;margin-top:10px;font-size:13px;color:var(--muted);cursor:pointer;line-height:1.5}
-.check input[type="checkbox"]{
-  appearance:none;-webkit-appearance:none;flex:none;margin:0;margin-top:2px;
-  width:20px;height:20px;border-radius:6px;
-  border:1.5px solid rgba(230,187,115,.5);background:rgba(7,13,26,.65);position:relative;
-}
-.check input[type="checkbox"]:checked{background:linear-gradient(180deg,#f7dea9,#e6bb73);border-color:#e6bb73}
-.check input[type="checkbox"]:checked::after{
-  content:"✓";position:absolute;inset:0;display:grid;place-items:center;
-  color:#1c1404;font-size:13px;font-weight:900;line-height:1;
-}
-.check input[type="checkbox"]:focus-visible{outline:2px solid var(--gold-light);outline-offset:2px}
-.input:disabled{opacity:.4}
-.input.invalid{border-color:#ff8e7a;box-shadow:0 0 0 3px rgba(255,142,122,.18)}
-input[type="file"].input{padding:10px 12px;font-size:13.5px;color:var(--muted)}
-input[type="file"].input::file-selector-button{
-  font:inherit;font-size:12.5px;font-weight:800;color:#1c1404;background:linear-gradient(180deg,#f7dea9,#e6bb73);
-  border:0;border-radius:9px;padding:7px 10px;margin-right:10px;cursor:pointer;
-}
-.photo-name{margin:8px 0 0;font-size:12px;color:var(--gold-light);min-height:16px;word-break:break-all}
-.chat-form-actions{display:grid;gap:9px;grid-template-columns:1fr;margin-top:6px}
-.form-status{min-height:20px;margin:10px 0 0;font-size:13px;color:var(--ok);text-align:center;font-weight:700}
-.form-status.err{color:#ffb09e}
-
 .pay-panel{
   margin:0 14px 16px;padding:16px;border-radius:16px;
   border:1px solid var(--line);background:rgba(230,187,115,.06);font-size:13.5px;
@@ -504,7 +422,32 @@ input[type="file"].input::file-selector-button{
 .pay-panel .pay-actions .btn{min-height:44px;padding:8px 16px;font-size:13.5px;border-radius:12px;flex:1 1 160px}
 .pay-panel .pay-note{margin:10px 0 0;font-size:12px;color:var(--muted-2);line-height:1.6}
 
-/* ---------- 미리보기 ---------- */
+
+/* ---------- 텔레그램 1:1 상담 카드 ---------- */
+.tg-body{padding:18px 16px 18px}
+.tg-fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}
+.tg-fieldset legend{padding:0;margin-bottom:10px;font-size:13px;font-weight:800;color:var(--gold-light);letter-spacing:.02em}
+.tg-selected{
+  padding:14px 16px;border-radius:16px;
+  border:1px solid var(--line);background:rgba(230,187,115,.07);
+}
+.tg-label{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.tg-selected-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tg-selected-row b{font-size:16px;font-weight:800;line-height:1.4}
+.tg-price{font-family:var(--serif);font-size:26px;font-weight:500;color:var(--gold-light);white-space:nowrap;line-height:1.1}
+.tg-selected-desc{margin:6px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.tg-pay{margin:14px 0 0}
+html[lang="ko"] .pay-intl{display:none}
+html[lang="en"] .pay-ko, html[lang="ru"] .pay-ko{display:none}
+.tg-cta{margin-top:16px;min-height:58px;font-size:16.5px;letter-spacing:-.01em}
+.tg-cta-note{margin:10px 0 0;text-align:center;font-size:12px;color:var(--muted-2);line-height:1.6}
+.tg-promise-box{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft)}
+.tg-promise-title{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--gold);margin-bottom:8px}
+.tg-promise{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.tg-promise li{position:relative;padding-left:22px;font-size:13.8px;line-height:1.5;color:#dfe4ed}
+.tg-promise li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold);font-size:12px;line-height:1.7}
+
+/* ---------- 샘플 톤 ---------- */
 .preview-wrap{max-width:640px;margin:0 auto}
 .tabs{display:flex;gap:8px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
 .tab{
@@ -564,17 +507,6 @@ footer{
 .sticky-cta .btn{min-height:50px;padding:8px 16px;font-size:14.5px;flex:none;white-space:nowrap}
 .sticky-cta.hidden{transform:translateY(110%);opacity:0;pointer-events:none}
 
-/* ---------- 토스트 ---------- */
-.toast{
-  position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));z-index:60;
-  transform:translate(-50%, 16px);opacity:0;pointer-events:none;
-  max-width:calc(100vw - 32px);padding:12px 18px;border-radius:14px;
-  background:#f6dca6;color:#221703;font-size:13.5px;font-weight:800;text-align:center;
-  box-shadow:0 14px 34px rgba(0,0,0,.45);
-  transition:opacity .2s ease, transform .2s ease;
-}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-
 /* ---------- 데스크톱(>=720px) ---------- */
 @media (min-width:720px){
   body{padding-bottom:0}
@@ -585,23 +517,19 @@ footer{
   .sub-grid{grid-template-columns:repeat(2,1fr);align-items:stretch}
   .steps{grid-template-columns:repeat(3,1fr)}
   .chips{grid-template-columns:1fr 1fr}
-  .chat-form-actions{grid-template-columns:1.5fr 1fr}
   .addon{flex-direction:row;align-items:center;justify-content:space-between}
   .addon .addon-copy{flex:1}
   .notes{grid-template-columns:repeat(2,1fr)}
   section{padding:70px 0 10px}
-  .chat-log{max-height:460px}
 }
 @media (max-width:719px){
   .sticky-cta{display:flex}
   .top-hours{display:none}
   .hero-cta{flex-direction:column}
   .hero-cta .btn{flex:0 0 auto;width:100%;max-width:none}
-  .chat-log{max-height:360px}
   .bubble{max-width:92%}
 }
 @media (max-width:359px){
-  .field-row{grid-template-columns:1fr}
   .hero h1{font-size:34px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -612,11 +540,6 @@ footer{
 </head>
 <body>
 
-<!-- 미리보기 모드 안내 (Supabase 미연결 시) -->
-<div class="setup-notice" id="setupNotice" role="status">
-  <span class="dot"></span>
-  <span data-i18n="notice.preview">미리보기 모드 — Supabase가 연결되지 않아 지금은 실제 접수가 저장되지 않습니다</span>
-</div>
 
 <!-- ================= HERO ================= -->
 <header class="hero">
@@ -630,7 +553,7 @@ footer{
         </span>
       </div>
       <div class="top-right">
-        <div class="top-hours" id="hoursTop">운영 시간은 공지 기준</div>
+        <div class="top-hours" id="hoursTop">24시간 접수 · 영업시간 내 답변</div>
         <div class="lang-switch" role="group" aria-label="Language / 언어">
           <button type="button" data-lang="ko" aria-pressed="true" title="한국어">KO</button>
           <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
@@ -640,7 +563,7 @@ footer{
     </div>
 
     <div class="hero-body">
-      <span class="eyebrow" data-i18n="hero.eyebrow">🌙 웹 1:1 바로 상담 · ✈️ 텔레그램 24시 자동 상담</span>
+      <span class="eyebrow" data-i18n="hero.eyebrow">🌙 텔레그램 1:1 상담 · ✈️ 24시간 접수</span>
       <h1>
         <span class="h-sub" data-i18n="hero.sub">새벽 사주·타로</span>
         <span class="h-gold" data-i18n="hero.title">온월</span>
@@ -648,8 +571,8 @@ footer{
       <p class="lede" data-i18n-html="hero.lede">잠 못 드는 밤, 네가 듣고 싶던 <b>진짜 답</b>.</p>
 
       <div class="hero-cta">
-        <button type="button" class="btn btn-gold" id="heroWebBtn" data-i18n="hero.cta.web">💬 웹 1:1 바로 상담 · 앱 설치 0</button>
-        <button type="button" class="btn btn-ghost" id="heroTgBtn" data-i18n="hero.cta.tg">✈️ 텔레그램 24시 자동 상담 봇</button>
+        <a class="btn btn-gold" id="heroTgBtn" href="https://t.me/onwol_saju_bot" target="_blank" rel="noopener" data-tg-link data-i18n="hero.cta.tg">✈️ 텔레그램 1:1 상담 시작</a>
+        <a class="btn btn-ghost" href="#chat" data-i18n="hero.cta.card">상담 메뉴·결제 안내</a>
         <a class="btn btn-ghost" href="#menu" data-i18n="hero.cta.menu">메뉴·가격 보기</a>
       </div>
 
@@ -669,7 +592,7 @@ footer{
       <div class="sec-head">
         <span class="kicker" data-i18n="concerns.kicker">FOR YOU</span>
         <h2 data-i18n="concerns.title">이런 고민, 혼자 끙끙대지 마세요</h2>
-        <p data-i18n="concerns.desc">30~50대 마음으로 읽는 상담입니다.</p>
+        <p data-i18n="concerns.desc">30~50대 마음으로 읽는 상담입니다. 어떤 이야기든 텔레그램 1:1 상담으로만 조용히 주고받습니다.</p>
       </div>
 
       <div class="concern-grid">
@@ -823,14 +746,14 @@ footer{
           <span class="step-no">1</span>
           <div>
             <h3 data-i18n="steps.s1.t">메뉴 고르기</h3>
-            <p data-i18n-html="steps.s1.d">메뉴를 누르면 아래 웹 상담 패널에 자동으로 선택됩니다.</p>
+            <p data-i18n-html="steps.s1.d">위에서 원하는 메뉴를 누르면 아래 <b>텔레그램 상담 카드</b>에 자동으로 선택됩니다.</p>
           </div>
         </li>
         <li class="step">
           <span class="step-no">2</span>
           <div>
-            <h3 data-i18n="steps.s2.t">웹 채팅 또는 텔레그램으로 접수</h3>
-            <p data-i18n-html="steps.s2.d">생년월일시·고민 한 줄·입금자명을 적어 보내세요.</p>
+            <h3 data-i18n="steps.s2.t">텔레그램에서 상담 시작</h3>
+            <p data-i18n-html="steps.s2.d">카드의 버튼으로 텔레그램 봇(<b>@onwol_saju_bot</b>)을 열고 <b>생년월일시·고민 한 줄</b>(선택: 손금 사진)을 보내 주세요. 입금 계좌 또는 Buy Me a Coffee 결제 안내도 카드에 있습니다.</p>
           </div>
         </li>
         <li class="step">
@@ -844,31 +767,27 @@ footer{
     </div>
   </section>
 
-  <!-- ================= 웹 1:1 상담 채팅 패널 ================= -->
+  <!-- ================= 텔레그램 1:1 상담 시작 카드 ================= -->
   <section id="chat">
     <div class="wrap" style="max-width:720px">
       <div class="sec-head">
-        <span class="kicker" data-i18n="chat.kicker">LIVE 1:1</span>
-        <h2 data-i18n="chat.title">웹에서 바로 1:1 상담 접수</h2>
-        <p data-i18n="chat.desc">앱 설치 없이 이 화면에서 바로 접수합니다. 정보를 적고 보내면 입금 안내가 바로 뜹니다.</p>
+        <span class="kicker" data-i18n="chat.kicker">TELEGRAM 1:1</span>
+        <h2 data-i18n="chat.title">텔레그램으로 1:1 상담 시작</h2>
+        <p data-i18n="chat.desc">앱 설치 없이 텔레그램 봇(@onwol_saju_bot)에서 바로 1:1로 상담합니다. 메뉴를 고르고, 아래 버튼으로 텔레그램을 열어 질문을 보내 주세요.</p>
       </div>
 
       <div class="chat-panel" id="chatPanel">
         <div class="chat-head">
           <span class="c-ava" aria-hidden="true">月</span>
           <div>
-            <b data-i18n="chat.head.name">온월 1:1 웹 상담</b>
-            <small data-i18n="chat.head.sub">앱 설치 0 · 이 화면에서 바로 접수</small>
+            <b data-i18n="chat.head.name">온월 텔레그램 1:1 상담</b>
+            <small data-i18n="chat.head.sub">@onwol_saju_bot · 24시간 접수</small>
           </div>
-          <span class="chat-badge demo" id="chatBadge" data-i18n="chat.badge.demo">🧪 데모</span>
+          <span class="chat-badge tg">✈️ Telegram</span>
         </div>
 
-        <div class="mode-banner demo" id="chatModeBanner" role="status">🧪 데모 미리보기 모드</div>
-
-        <div class="chat-log" id="chatLog" aria-live="polite"></div>
-
-        <form class="chat-form" id="chatForm" novalidate autocomplete="off">
-          <fieldset>
+        <div class="tg-body">
+          <fieldset class="tg-fieldset">
             <legend data-i18n="chat.step1">1. 상담 메뉴 선택</legend>
             <div class="chips" id="chatMenuChips">
               <label class="chip">
@@ -898,74 +817,56 @@ footer{
             </div>
           </fieldset>
 
-          <div class="field-row">
-            <div class="field">
-              <label class="flabel" for="birthDate" data-i18n="chat.lbl.birth">2. 생년월일</label>
-              <input class="input" type="date" id="birthDate" name="birthDate" min="1930-01-01" max="2015-12-31">
+          <div class="tg-selected" aria-live="polite">
+            <span class="tg-label" data-i18n="tg.selected.label">선택한 메뉴</span>
+            <div class="tg-selected-row">
+              <b id="tgSelName">오늘의 타로 &amp; 고민 한 줄 처방</b>
+              <span class="tg-price" id="tgSelPrice">2,900원</span>
             </div>
-            <div class="field">
-              <label class="flabel" for="calType" data-i18n="chat.lbl.cal">양력 / 음력</label>
-              <select class="input" id="calType" name="calType">
-                <option value="solar" selected data-i18n="cal.solar">양력</option>
-                <option value="lunar" data-i18n="cal.lunar">음력</option>
-              </select>
+            <p class="tg-selected-desc" id="tgSelDesc">핵심 1질문 · 1회 답변 · 영업시간 내 10분 이내</p>
+          </div>
+
+          <div class="pay-panel tg-pay" id="payPanel">
+            <div class="pay-ko">
+              <h4>💳 <span data-i18n="pay.title">입금 안내</span></h4>
+              <div class="pay-row"><span data-i18n="pay.amount">금액</span><strong id="tgAmountKo">2,900원</strong></div>
+              <div class="pay-row"><span data-i18n="pay.bankLabel">입금 계좌</span></div>
+              <div class="pay-bank" id="tgBank">하나은행 10391069692107 (예금주: 신은희)</div>
+              <p class="pay-note" id="tgPayNoteKo">입금하실 때 성함(입금자명)을 적어 주세요. 텔레그램 봇에서 메뉴·생년월일시·질문을 보내시면 입금 확인 후 텔레그램으로 답변드립니다.</p>
+            </div>
+            <div class="pay-intl">
+              <h4>💳 <span data-i18n="pay.title">Payment</span></h4>
+              <div class="pay-row"><span data-i18n="pay.amount">Amount</span><strong id="tgAmountIntl">$3.99</strong></div>
+              <div class="pay-actions">
+                <a class="btn btn-gold" id="tgPayBtn" href="https://buymeacoffee.com/onwol" target="_blank" rel="noopener">☕ Buy Me a Coffee — Pay $3.99 ↗</a>
+              </div>
+              <p class="pay-note" id="tgPayNoteIntl">Pay securely on Buy Me a Coffee, then send your birth date &amp; time and question to @onwol_saju_bot on Telegram. Your reading arrives on Telegram once payment is confirmed.</p>
             </div>
           </div>
 
-          <div class="field">
-            <label class="flabel" for="birthTime"><span data-i18n="chat.lbl.time">태어난 시간</span> <span data-i18n="chat.lbl.timeOpt">(선택)</span></label>
-            <input class="input" type="time" id="birthTime" name="birthTime">
-            <label class="check" for="timeUnknown">
-              <input type="checkbox" id="timeUnknown" name="timeUnknown">
-              <span data-i18n="chat.unknownTime">태어난 시간을 몰라요</span>
-            </label>
+          <a class="btn btn-gold btn-block tg-cta" id="tgCta" href="https://t.me/onwol_saju_bot" target="_blank" rel="noopener" data-tg-link data-i18n="tg.cta">✈️ 텔레그램에서 @onwol_saju_bot 상담 시작</a>
+          <p class="tg-cta-note" data-i18n="tg.ctaNote">버튼을 누르면 텔레그램 대화가 열립니다. 선택한 메뉴와 생년월일시·고민 한 줄·손금 사진(선택)을 보내 주세요.</p>
+
+          <div class="tg-promise-box">
+            <span class="tg-promise-title" data-i18n="tg.promise.title">온월 상담 원칙</span>
+            <ul class="tg-promise">
+              <li data-i18n="tg.p1">500~1,200자 이상 정성 장문 답변</li>
+              <li data-i18n="tg.p2">추가 질문 환영</li>
+              <li data-i18n="tg.p3">24시간 접수</li>
+            </ul>
           </div>
-
-          <div class="field" id="questionField">
-            <label class="flabel" for="question"><span data-i18n="chat.lbl.question">3. 고민 한 줄</span> <span id="questionReq" data-i18n="chat.lbl.questionOpt">(핵심 1질문)</span></label>
-            <input class="input" type="text" id="question" name="question" maxlength="120" placeholder="예: 헤어진 사람이 다시 연락할까요?">
-          </div>
-
-          <div class="field" id="emailField" hidden>
-            <label class="flabel" for="email"><span data-i18n="chat.lbl.email">이메일 주소</span> <span data-i18n="chat.lbl.emailReq">(구독 필수 · 매일 아침 발송)</span></label>
-            <input class="input" type="email" id="email" name="email" inputmode="email" maxlength="254" placeholder="name@example.com">
-          </div>
-
-          <div class="field">
-            <label class="flabel" for="depositor"><span data-i18n="chat.lbl.depositor">4. 입금자명</span> <span data-i18n="chat.lbl.depositorHint">(결제 시 표시되는 이름)</span></label>
-            <input class="input" type="text" id="depositor" name="depositor" maxlength="60" placeholder="예: 홍길동">
-          </div>
-
-          <div class="field" id="photoField">
-            <label class="flabel" for="palmPhoto"><span data-i18n="chat.lbl.photo">5. 손금 사진 첨부</span> <span data-i18n="chat.lbl.photoOpt">(선택 · 밝은 곳에서 손바닥 정면 1장)</span></label>
-            <input class="input" type="file" id="palmPhoto" name="palmPhoto" accept="image/*">
-            <p class="photo-name" id="palmPhotoName"></p>
-          </div>
-
-          <label class="check consent" for="consent">
-            <input type="checkbox" id="consent" name="consent">
-            <span data-i18n="chat.consent">생년월일시·고민·손금 사진은 상담 목적에만 사용하며 외부에 공유하지 않는 것에 동의합니다. 참고용 상담이며 법률·의료 자문이 아닙니다.</span>
-          </label>
-
-          <div class="chat-form-actions">
-            <button type="submit" class="btn btn-gold" id="chatSend" data-i18n="chat.send">상담 접수 보내기</button>
-            <button type="button" class="btn btn-soft" id="chatReset" data-i18n="chat.reset" hidden>새 상담 접수 (초기화)</button>
-          </div>
-          <p class="form-status" id="chatStatus" role="status" aria-live="polite"></p>
-        </form>
-
-        <div class="pay-panel" id="payPanel" hidden></div>
+        </div>
       </div>
 
-      <p class="preview-disclaimer" data-i18n="chat.privacy">입력하신 정보는 상담 목적에만 사용되며 외부에 공유하지 않습니다.</p>
+      <p class="preview-disclaimer" data-i18n="chat.privacy">텔레그램 상담 내용은 상담 목적에만 사용되며 외부에 공유하지 않습니다. 본 상담은 참고용이며 법률·의료 자문이 아닙니다.</p>
     </div>
   </section>
 
-  <!-- ================= 미리보기 ================= -->
+  <!-- ================= 샘플 톤 ================= -->
   <section id="preview">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker" data-i18n="preview.kicker">PREVIEW</span>
+        <span class="kicker" data-i18n="preview.kicker">SAMPLE</span>
         <h2 data-i18n="preview.title">이런 톤으로 답해 드립니다</h2>
         <p data-i18n="preview.desc">뻔한 "좋은 일 있을 거예요"는 안 합니다. 가상의 질문으로 만든 샘플이에요.</p>
       </div>
@@ -979,7 +880,7 @@ footer{
         <article class="chat" id="panel-reunion" role="tabpanel" aria-labelledby="tab-reunion">
           <div class="chat-head">
             <span class="c-ava" aria-hidden="true">月</span>
-            <div><b data-i18n="brand.name">온월 (ONWOL)</b><small data-i18n="preview.reunion.small">웹 1:1 채팅 · 재회운 샘플</small></div>
+            <div><b data-i18n="brand.name">온월 (ONWOL)</b><small data-i18n="preview.reunion.small">텔레그램 1:1 · 재회운 샘플</small></div>
           </div>
           <div class="chat-body">
             <div class="bubble client"><span class="q-label" data-i18n="preview.qlabel">손님 (가상 질문)</span><span data-i18n="preview.reunion.q">헤어진 지 3개월 됐어요.</span></div>
@@ -994,7 +895,7 @@ footer{
         <article class="chat" id="panel-divorce" role="tabpanel" aria-labelledby="tab-divorce" hidden>
           <div class="chat-head">
             <span class="c-ava" aria-hidden="true">月</span>
-            <div><b data-i18n="brand.name">온월 (ONWOL)</b><small data-i18n="preview.divorce.small">웹 1:1 채팅 · 이혼·부부 갈등 샘플</small></div>
+            <div><b data-i18n="brand.name">온월 (ONWOL)</b><small data-i18n="preview.divorce.small">텔레그램 1:1 · 이혼·부부 갈등 샘플</small></div>
           </div>
           <div class="chat-body">
             <div class="bubble client"><span class="q-label" data-i18n="preview.qlabel">손님 (가상 질문)</span><span data-i18n="preview.divorce.q">결혼 12년 차, 남편과 대화가 끊긴 지 오래예요.</span></div>
@@ -1021,7 +922,7 @@ footer{
       <div class="notes">
         <div class="note-card">
           <h4 data-i18n="notes.n1.t">💬 진행 방식</h4>
-          <p data-i18n-html="notes.n1.d">웹 1:1 채팅 또는 텔레그램 봇으로만 진행합니다.</p>
+          <p data-i18n-html="notes.n1.d">상담은 텔레그램 봇(<b>@onwol_saju_bot</b>) 1:1로만 진행합니다. 대면·전화 상담이 아니고, 상담 내용은 다른 손님에게 보이지 않습니다.</p>
         </div>
         <div class="note-card">
           <h4 data-i18n="notes.n2.t">⏰ 답변 시간</h4>
@@ -1059,14 +960,11 @@ footer{
 <!-- ================= 스티키 CTA (모바일) ================= -->
 <div class="sticky-cta" id="stickyCta">
   <div class="sp">
-    <small data-i18n="sticky.small">웹 1:1 · 텔레그램 24시</small>
-    <b data-i18n="sticky.b">2,900원부터 · 오늘 접수</b>
+    <small data-i18n="sticky.small">텔레그램 1:1 · 24시간 접수</small>
+    <b data-i18n="sticky.b">2,900원부터 · 24시간 접수</b>
   </div>
-  <button type="button" class="btn btn-gold" id="stickyBtn" data-i18n="sticky.btn">상담 시작</button>
+  <a class="btn btn-gold" id="stickyBtn" href="https://t.me/onwol_saju_bot" target="_blank" rel="noopener" data-tg-link data-i18n="sticky.btn">텔레그램 상담</a>
 </div>
-
-<!-- ================= 토스트 ================= -->
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!-- =====================================================================
      [i18n] 한국어(ko) · English(en) · Русский(ru)
@@ -1075,29 +973,25 @@ footer{
 var I18N = {
   ko: {
     "meta.title": "온월 (ONWOL) — 새벽 사주·타로 | 재회운·이혼 고민·2027 대운 1:1 상담",
-    "meta.desc": "잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 웹 1:1 채팅과 텔레그램 봇으로 2,900원부터.",
-    "notice.preview": "미리보기 모드 — Supabase가 연결되지 않아 지금은 실제 접수가 저장되지 않습니다",
+    "meta.desc": "잠 못 드는 밤, 네가 듣고 싶던 진짜 답. 온월(ONWOL)에서 재회운·이혼 고민·2027 정미년 대운·사주·손금·오늘의 타로를 텔레그램 1:1 상담으로 2,900원부터.",
     "brand.name": "온월 (ONWOL)",
     "brand.sub": "새벽 사주·타로",
-    "hours.top.default": "운영 시간은 공지 기준",
+    "hours.top.default": "24시간 접수 · 영업시간 내 답변",
     "hours.top.set": "운영 시간 · {hours}",
-    "hours.sentence.default": "운영 시간은 공지 기준.",
+    "hours.sentence.default": "24시간 접수 · 영업시간 내 순차 답변.",
     "hours.sentence.set": "운영 시간: {hours}",
-
-    "hero.eyebrow": "🌙 웹 1:1 바로 상담 · ✈️ 텔레그램 24시 자동 상담",
+    "hero.eyebrow": "🌙 텔레그램 1:1 상담 · ✈️ 24시간 접수",
     "hero.sub": "새벽 사주·타로",
     "hero.title": "온월",
     "hero.lede": "잠 못 드는 밤, 네가 듣고 싶던 <b>진짜 답</b>.<br>헤어진 그 사람 <b>재회운</b>부터 남에게 못 꺼내는 <b>이혼·부부 갈등</b>, <b>2027 정미년 대운</b>·<b>오늘의 타로</b>까지.<br>뻔한 덕담 말고, 내 이야기에 맞춘 한 줄.",
-    "hero.cta.web": "💬 웹 1:1 바로 상담 · 앱 설치 0",
-    "hero.cta.tg": "✈️ 텔레그램 24시 자동 상담 봇",
+    "hero.cta.tg": "✈️ 텔레그램 1:1 상담 시작",
     "hero.cta.menu": "메뉴·가격 보기",
     "trust.1": "1:1 비공개",
     "trust.2": "영업시간 내 10분 이내 1차 답변",
     "trust.3": "2,900원부터",
-
     "concerns.kicker": "FOR YOU",
     "concerns.title": "이런 고민, 혼자 끙끙대지 마세요",
-    "concerns.desc": "30~50대 마음으로 읽는 상담입니다. 어떤 이야기든 웹 1:1 채팅 또는 텔레그램 봇으로만 조용히 주고받습니다.",
+    "concerns.desc": "30~50대 마음으로 읽는 상담입니다. 어떤 이야기든 텔레그램 1:1 상담으로만 조용히 주고받습니다.",
     "c1.pill": "1순위 상담",
     "c1.title": "재회운 · 상대 속마음",
     "c1.desc": "헤어진 그 사람, 아직 내 생각이 날까. 먼저 연락해도 될까. 희망고문 말고 <b>기다릴지, 접을지</b> 흐름과 연락 타이밍부터 짚어 드립니다.",
@@ -1107,7 +1001,6 @@ var I18N = {
     "c3.desc": "돈·일·인간관계. 생년월일시 기준으로 2027년 상·하반기 흐름과 조심할 달, 움직일 달을 알려 드립니다.",
     "c4.title": "오늘의 타로 · 손금 한 줄",
     "c4.desc": "선택 앞에서 답답할 때, 카드와 손바닥 한 장으로 가볍게 정리하는 한 줄 처방.",
-
     "menu.kicker": "MENU",
     "menu.title": "고민의 크기만큼, 세 가지로",
     "menu.desc": "가볍게 던지는 한 마디부터 2027년 전체를 내다보는 종합 리포트까지. 모든 상담은 텍스트 1:1로 진행됩니다.",
@@ -1144,7 +1037,6 @@ var I18N = {
     "plan.monthly.title": "월별 흐름 텍스트본",
     "plan.monthly.desc": "2027년 1월~12월, 달마다 어떤 기운이 들어오고 무엇을 조심할지 한 달씩 텍스트로 정리해 드립니다.",
     "plan.monthly.cta": "옵션으로 신청",
-
     "sub.kicker": "DAILY ORACLE",
     "sub.title": "매일 아침 8시, 오늘의 운세가 문 앞에",
     "sub.desc": "생년월일만 있으면 매일 아침 맞춤 운세를 받아보세요. 이메일 또는 텔레그램으로 발송합니다.",
@@ -1168,25 +1060,19 @@ var I18N = {
     "sub.a.f3": "🎁 <b>2027 정미년 대운 요약 리포트 무료 포함</b>",
     "sub.a.f4": "언제든 해지 가능 · 연 1회 결제",
     "sub.a.cta": "연 39,000원으로 구독 시작",
-
     "steps.kicker": "HOW IT WORKS",
     "steps.title": "신청은 3단계면 끝",
     "steps.s1.t": "메뉴 고르기",
-    "steps.s1.d": "위에서 원하는 메뉴를 누르면 아래 <b>웹 상담 패널</b>에 자동으로 선택됩니다.",
-    "steps.s2.t": "웹 채팅 또는 텔레그램으로 접수",
-    "steps.s2.d": "웹 1:1 채팅 패널에 <b>생년월일시·고민 한 줄·입금자명</b>(선택: 손금 사진)을 적어 보내거나, 텔레그램 봇에서 버튼으로 따라오시면 됩니다.",
+    "steps.s1.d": "위에서 원하는 메뉴를 누르면 아래 <b>텔레그램 상담 카드</b>에 자동으로 선택됩니다.",
+    "steps.s2.t": "텔레그램에서 상담 시작",
+    "steps.s2.d": "카드의 버튼으로 텔레그램 봇(<b>@onwol_saju_bot</b>)을 열고 <b>생년월일시·고민 한 줄</b>(선택: 손금 사진)을 보내 주세요. 입금 계좌 또는 Buy Me a Coffee 결제 안내도 카드에 있습니다.",
     "steps.s3.t": "입금 확인 후 텍스트 리포트 수령",
     "steps.s3.d": "입금을 확인하면 순서대로 답변드립니다. <b>2,900원은 영업시간 내 10분 이내</b> 1차 답변.",
-
-    "chat.kicker": "LIVE 1:1",
-    "chat.title": "웹에서 바로 1:1 상담 접수",
-    "chat.desc": "앱 설치 없이 이 화면에서 바로 접수합니다. 정보를 적고 보내면 입금 안내가 바로 뜹니다.",
-    "chat.head.name": "온월 1:1 웹 상담",
-    "chat.head.sub": "앱 설치 0 · 이 화면에서 바로 접수",
-    "chat.badge.demo": "🧪 데모",
-    "chat.badge.live": "🟢 실시간",
-    "chat.mode.demo": "🧪 데모 미리보기 모드 — Supabase가 연결되지 않아 지금은 실제 접수가 저장되지 않습니다. 입력하신 내용은 어디에도 전송되지 않고, 아래에 체험용 답장만 보여 드려요.",
-    "chat.mode.live": "🟢 실시간 접수 중 — 보내신 내용은 상담 접수용으로만 안전하게 저장됩니다.",
+    "chat.kicker": "TELEGRAM 1:1",
+    "chat.title": "텔레그램으로 1:1 상담 시작",
+    "chat.desc": "앱 설치 없이 텔레그램 봇(@onwol_saju_bot)에서 바로 1:1로 상담합니다. 메뉴를 고르고, 아래 버튼으로 텔레그램을 열어 질문을 보내 주세요.",
+    "chat.head.name": "온월 텔레그램 1:1 상담",
+    "chat.head.sub": "@onwol_saju_bot · 24시간 접수",
     "chat.step1": "1. 상담 메뉴 선택",
     "chat.chip.taro": "타로 · 재회 · 고민 한 줄",
     "chat.chip.taro.s": "핵심 1질문 · 1회 답변 · 2,900원",
@@ -1200,103 +1086,33 @@ var I18N = {
     "chat.chip.daily_monthly.s": "매일 아침 이메일/텔레그램 · 월 4,900원",
     "chat.chip.daily_annual": "데일리 운세 구독 · 연간 패스",
     "chat.chip.daily_annual.s": "33% 할인 · 2027 대운 무료 포함 · 연 39,000원",
-    "chat.lbl.birth": "2. 생년월일",
-    "chat.birth.req.req": "(필수)",
-    "chat.birth.req.opt": "(선택)",
-    "chat.lbl.cal": "양력 / 음력",
-    "cal.solar": "양력",
-    "cal.lunar": "음력",
-    "chat.lbl.time": "태어난 시간",
-    "chat.lbl.timeOpt": "(선택)",
-    "chat.unknownTime": "태어난 시간을 몰라요",
-    "chat.lbl.question": "3. 고민 한 줄",
-    "chat.lbl.questionOpt": "(핵심 1질문)",
-    "chat.lbl.questionSub": "(선택)",
-    "chat.lbl.email": "이메일 주소",
-    "chat.lbl.emailReq": "(구독 필수 · 매일 아침 발송)",
-    "chat.lbl.depositor": "4. 입금자명",
-    "chat.lbl.depositorHint": "(결제 시 표시되는 이름)",
-    "chat.lbl.photo": "5. 손금 사진 첨부",
-    "chat.lbl.photoOpt": "(선택 · 밝은 곳에서 손바닥 정면 1장)",
-    "chat.consent": "생년월일시·고민·손금 사진은 상담 목적에만 사용하며 외부에 공유하지 않는 것에 동의합니다. 참고용 상담이며 법률·의료 자문이 아닙니다.",
-    "chat.send": "상담 접수 보내기",
-    "chat.reset": "새 상담 접수 (초기화)",
-    "chat.privacy": "입력하신 정보는 상담 목적에만 사용되며 외부에 공유하지 않습니다. 이 화면의 접수는 상담 참고용이며 법률·의료 자문이 아닙니다.",
-    "ph.question.taro": "예: 헤어진 사람이 다시 연락할까요?",
-    "ph.question.daeun": "예: 2027년에 이직해도 될까요? (선택)",
-    "ph.question.full": "예: 결혼 12년차, 계속 살지 고민됩니다",
-    "ph.question.monthly": "예: 2027년에 꼭 조심해야 할 달은? (선택)",
-    "ph.question.daily_monthly": "예: 요즘 가장 신경 쓰이는 것 (선택)",
-    "ph.question.daily_annual": "예: 요즘 가장 신경 쓰이는 것 (선택)",
-    "ph.depositor": "예: 홍길동",
-    "photo.selected": "🖐️ 첨부됨: {name}",
-    "err.birth": "생년월일을 입력해 주세요.",
-    "err.question": "고민 한 줄을 적어 주세요. (핵심 질문 1개)",
-    "err.email": "이메일 주소를 정확히 적어 주세요.",
-    "err.depositor": "입금자명(결제자 이름)을 적어 주세요.",
-    "err.consent": "개인정보 이용 동의에 체크해 주세요.",
-    "err.live": "연결에 실패했어요. 잠시 후 다시 시도해 주세요.",
-    "toast.tg": "텔레그램 봇 연결 준비 중입니다",
-    "toast.photoBig": "사진은 8MB 이하 이미지 1장으로 올려 주세요",
-    "toast.photoBad": "사진을 읽지 못해 사진 없이 접수합니다",
-    "toast.sentDemo": "데모 접수 — 실제로는 전송되지 않았어요",
-    "toast.sentLive": "접수 완료! 입금 안내를 확인해 주세요",
-    "toast.reset": "새 상담으로 초기화했어요",
-    "chat.welcome": "안녕하세요, 온월(ONWOL)입니다 🌙\n아래에서 메뉴를 고르고 생년월일시·고민 한 줄·입금자명을 적어 보내 주세요. 입금이 확인되면 이 대화로 답변을 드립니다.\n(구독 메뉴는 이메일 주소를 함께 적어 주세요.)",
-    "chat.sys.demo": "🧪 데모 모드 — 실제 접수·저장은 되지 않았습니다. 아래는 체험용 예시 답장입니다.",
-    "chat.sys.live": "✅ 접수 완료 · 접수번호 {id}",
-    "sum.header": "🌙 웹 상담 접수",
-    "sum.menu": "메뉴",
-    "sum.birth": "생년월일시",
-    "sum.question": "고민 한 줄",
-    "sum.email": "이메일",
-    "sum.depositor": "입금자명",
-    "sum.photo": "손금 사진",
-    "sum.none": "없음",
-    "sum.unknown": "시간 모름",
-    "cal.short.solar": "양력",
-    "cal.short.lunar": "음력",
-    "chat.demoReply.taro": "상대분은 지금 마음이 완전히 식었다기보다, 먼저 손 내밀었다가 거절당할까 봐 자존심으로 버티는 흐름이 강합니다. 이번 주 안에 장문의 감정 호소나 떠보는 안부로 먼저 흔들지 마세요. 한 박자 빈자리를 두셔야 상대 쪽에서 먼저 균열이 생기고 연락 타이밍이 열립니다.\n\n🧪 체험용 예시 답장입니다 — 실제 상담은 생년월일시·질문에 맞춰 달라집니다.",
-    "chat.demoReply.daeun": "2027 정미년은 그동안 묵혀 둔 것을 정리하고 새 판을 짜기 좋은 해입니다. 상반기에는 버티기보다 다져 두기에 집중하고, 7~8월 사이 한 번 크게 흔들리는 달이 오면 큰 결정은 미루세요. 돈은 새는 곳부터 막고, 관계는 오래된 약속을 한 번 점검하는 게 좋습니다.\n\n🧪 체험용 예시 답장입니다 — 실제 상담은 생년월일시에 맞춘 2027년 흐름으로 달라집니다.",
-    "chat.demoReply.full": "사주 원국은 밖으로 드러내기보다 안으로 쌓아 두는 기운이 강하고, 2027년에는 그 안에 쌓인 것이 밖으로 나오는 해입니다. 손금의 감정선은 길게 흐르지만 중간에 한 번 끊겨 있어, 고민의 핵심은 '얼마나 오래 버텼는지'보다 '내가 진짜 원하는 방향'을 다시 정하는 데 있습니다. 결론부터 말하면, 지금은 답을 받아내려 밀기보다 한 걸음 물러나 내 기준을 세우는 쪽이 2027년 운을 내 편으로 만듭니다.\n\n🧪 체험용 예시 답장입니다 — 실제 답변은 생년월일시·손금 사진·고민에 맞춰 달라집니다.",
-    "chat.demoReply.monthly": "2027 월별 흐름을 미리 보면, 3월과 9월은 움직일 달, 6월과 12월은 조심할 달로 잡힙니다. 달마다 문장 한 줄씩 정리해 드리는 텍스트본을 신청하시면 1월부터 12월까지 흐름을 한눈에 보실 수 있습니다.\n\n🧪 체험용 예시 답장입니다 — 실제 상담은 생년월일시에 맞춰 달라집니다.",
-    "chat.demoReply.daily_monthly": "온월 데일리 구독을 신청하시면 매일 아침 8시, 생년월일 기준 오늘의 사주 일진 기운과 오늘의 타로 1장(카드 이미지), 돈·연애·조심 포인트 3줄을 이메일 또는 텔레그램으로 보내 드립니다. 언제든 해지하실 수 있어요.\n\n🧪 체험용 예시 답장입니다 — 실제 구독 접수는 입금 확인 후 시작됩니다.",
-    "chat.demoReply.daily_annual": "연간 패스는 매일 아침 데일리 운세 1년 치를 33% 할인된 연 39,000원(월 3,250원꼴)에 받아보시고, 2027 정미년 대운 요약 리포트를 무료로 함께 받는 구성입니다. 매일 오전 8시(KST) 이메일 또는 텔레그램으로 발송되고, 언제든 해지하실 수 있어요.\n\n🧪 체험용 예시 답장입니다 — 실제 구독 접수는 입금 확인 후 시작됩니다.",
-
+    "chat.privacy": "텔레그램 상담 내용은 상담 목적에만 사용되며 외부에 공유하지 않습니다. 본 상담은 참고용이며 법률·의료 자문이 아닙니다.",
     "pay.title": "입금 안내",
     "pay.amount": "금액",
-    "pay.depositor": "입금자명",
     "pay.bankLabel": "입금 계좌",
-    "pay.linkBtn": "송금 링크 열기",
-    "pay.subLinkBtn": "구독 결제 링크 열기",
-    "pay.globalBtn": "Pay {price} securely ↗",
-    "pay.unset": "결제 수단(계좌·링크)이 아직 연결되지 않았습니다. 접수는 완료되었고, 운영자가 확인 후 이 화면으로 안내드립니다.",
-    "pay.note": "입금자명을 그대로 적어 주세요. 입금이 확인되면 이 화면으로 답변이 도착합니다.",
-    "pay.noteSub": "구독은 언제든 해지하실 수 있습니다. 매일 오전 8시(KST)에 발송되며, 해지 방법은 결제 확인 시 함께 안내드립니다.",
-    "pay.polling": "답변 대기 중…",
-
+    "pay.note": "입금하실 때 성함(입금자명)을 적어 주세요. 텔레그램 봇에서 메뉴·생년월일시·질문을 보내시면 입금 확인 후 텔레그램으로 답변드립니다.",
+    "pay.noteSub": "구독은 언제든 해지하실 수 있습니다. 매일 오전 8시(KST)에 이메일 또는 텔레그램으로 발송됩니다. 입금하실 때 성함(입금자명)을 적고, 텔레그램 봇으로 이메일 주소를 함께 보내 주세요.",
     "sign": "— 온월 (ONWOL)",
-    "preview.kicker": "PREVIEW",
+    "preview.kicker": "SAMPLE",
     "preview.title": "이런 톤으로 답해 드립니다",
     "preview.desc": "뻔한 \"좋은 일 있을 거예요\"는 안 합니다. 가상의 질문으로 만든 샘플이에요.",
     "preview.tab.reunion": "💔 재회운",
     "preview.tab.divorce": "🏠 이혼·부부 갈등",
     "preview.qlabel": "손님 (가상 질문)",
-    "preview.reunion.small": "웹 1:1 채팅 · 재회운 샘플",
+    "preview.reunion.small": "텔레그램 1:1 · 재회운 샘플",
     "preview.reunion.q": "헤어진 지 3개월 됐어요. 그 사람은 지금 저를 어떻게 생각하고 있을까요? 제가 먼저 연락하면 어떨까요?",
     "preview.reunion.a": "상대분은 지금 마음이 완전히 식었다기보다, 먼저 손 내밀었다가 거절당할까 봐 자존심으로 버티는 흐름이 강합니다.\n\n이번 주 안에 장문의 감정 호소나 떠보는 안부로 먼저 흔들지 마세요. 당장 답을 받아내려는 조급함을 내려놓고 한 박자 빈자리를 두셔야, 상대 쪽에서 먼저 균열이 생기고 연락 타이밍이 열립니다.",
-    "preview.divorce.small": "웹 1:1 채팅 · 이혼·부부 갈등 샘플",
+    "preview.divorce.small": "텔레그램 1:1 · 이혼·부부 갈등 샘플",
     "preview.divorce.q": "결혼 12년 차, 남편과 대화가 끊긴 지 오래예요. 계속 살아야 할지, 정리해야 할지 모르겠습니다.",
     "preview.divorce.a": "지금 가장 힘든 건 '같이 살지 말지'를 오늘 당장 결론 내려야 할 것 같은 압박감입니다.\n\n현재 흐름은 애정이 한꺼번에 무너진 상태라기보다, 서로의 서운함과 역할 피로가 쌓여 대화가 막힌 구간에 가깝습니다. 큰 결정은 잠깐 보류하시고, 이번 주엔 상대 탓이 아니라 '내가 진짜 버티기 힘든 한 가지'만 따로 적어 보세요. 2027년 정미년으로 넘어가는 변곡점에서 유지와 정리 중 어느 쪽이 내 숨통을 틔우는지 훨씬 또렷해집니다.\n\n(※ 본 상담은 법률 자문이 아닌 감정 정리 및 운세 흐름 참고용입니다.)",
     "preview.tag.reunion": "2,900원 · 고민 한 줄 처방 샘플",
     "preview.tag.divorce": "고민 상담 샘플",
     "preview.note": "※ 실제 답변은 질문 내용과 생년월일에 따라 달라집니다. 가상의 사례로 만든 예시예요.",
     "preview.disclaimer": "본 상담은 심리·명리·타로·손금 기반의 감정 정리와 재미·참고용 상담이며, 법률·재산분할·양육권·의료 자문이나 결정을 대신하지 않습니다.",
-
     "notes.kicker": "GOOD TO KNOW",
     "notes.title": "상담 전에 알아 두세요",
     "notes.n1.t": "💬 진행 방식",
-    "notes.n1.d": "웹 1:1 채팅 또는 텔레그램 봇으로만 진행합니다. 대면·전화 상담이 아니고, 상담 내용은 다른 손님에게 보이지 않습니다.",
+    "notes.n1.d": "상담은 텔레그램 봇(<b>@onwol_saju_bot</b>) 1:1로만 진행합니다. 대면·전화 상담이 아니고, 상담 내용은 다른 손님에게 보이지 않습니다.",
     "notes.n2.t": "⏰ 답변 시간",
     "notes.n2.d": "<b>2,900원</b>은 영업시간 내 <b>10분 이내</b> 1차 답변(핵심 1질문·1회 답변). 4,900원·9,900원은 접수 순서대로 답변드리며, 소요 시간은 접수 시 안내해 드립니다. {hours}",
     "notes.n3.t": "🖐️ 손금 사진 보내는 법",
@@ -1305,39 +1121,45 @@ var I18N = {
     "notes.n4.d": "<b>데일리 운세 구독</b>은 매일 오전 8시(KST)에 이메일 또는 텔레그램으로 발송됩니다. 언제든 해지할 수 있고, 구독 신청 시 이메일 주소를 적어 주세요.",
     "notes.n5.t": "⚖️ 중요한 결정 앞에서",
     "notes.n5.d": "이혼·재산분할·양육권처럼 중대한 결정은 <b>법률·의료 자문이 아닌 감정 정리와 참고용</b>으로만 활용해 주세요. 법적 문제는 변호사·법률구조공단 등 전문가 상담을 권장합니다.",
-
     "footer.disclaimer": "본 상담은 <b>명리·타로·손금 기반의 감정 정리와 재미·참고용 상담이며 의료·법률·투자 자문을 대체하지 않습니다.</b><br>이혼·재산분할·양육권 등 중대한 결정과 관련된 상담은 심리·명리·타로 기반의 <b>감정 정리와 참고용</b>으로만 활용해 주세요. 법률·재산분할·양육권·의료 문제는 변호사·법률구조공단 등 전문가의 상담을 권장합니다. 상담 결과에 따른 결정과 책임은 이용자 본인에게 있습니다.",
     "footer.copy": "© 2026 온월 (ONWOL)",
-    "sticky.small": "웹 1:1 · 텔레그램 24시",
-    "sticky.b": "2,900원부터 · 오늘 접수",
-    "sticky.btn": "상담 시작"
+    "sticky.small": "텔레그램 1:1 · 24시간 접수",
+    "sticky.b": "2,900원부터 · 24시간 접수",
+    "sticky.btn": "텔레그램 상담",
+    "hero.cta.card": "상담 메뉴·결제 안내",
+    "pay.noteIntl": "Buy Me a Coffee에서 결제하신 뒤, 텔레그램 @onwol_saju_bot으로 생년월일시와 질문을 보내 주세요. 입금이 확인되면 텔레그램으로 답변드립니다.",
+    "pay.noteIntlSub": "Buy Me a Coffee에서 구독하시면 매일 오전 8시(KST) 이메일 또는 텔레그램으로 발송됩니다. 결제 후 @onwol_saju_bot으로 이메일 주소를 보내 주세요. 언제든 해지하실 수 있습니다.",
+    "pay.bmcBtn": "☕ Buy Me a Coffee — {price} 결제 ↗",
+    "pay.bmcSubBtn": "☕ Buy Me a Coffee — {price} 구독 ↗",
+    "tg.selected.label": "선택한 메뉴",
+    "tg.cta": "✈️ 텔레그램에서 @onwol_saju_bot 상담 시작",
+    "tg.ctaNote": "버튼을 누르면 텔레그램 대화가 열립니다. 선택한 메뉴와 생년월일시·고민 한 줄·손금 사진(선택)을 보내 주세요.",
+    "tg.promise.title": "온월 상담 원칙",
+    "tg.p1": "500~1,200자 이상 정성 장문 답변",
+    "tg.p2": "추가 질문 환영",
+    "tg.p3": "24시간 접수"
   },
-
   en: {
     "meta.title": "ONWOL — K-Saju & Midnight Tarot | Honest Korean destiny & tarot readings for sleepless nights",
-    "meta.desc": "Honest Korean destiny & tarot readings for sleepless nights. Ex-reconciliation, divorce & marriage conflict, 2027 K-Saju, palm reading and today's tarot — 1:1 web chat or Telegram bot, from $3.99.",
-    "notice.preview": "Preview mode — Supabase is not connected, so submissions are not being saved yet",
+    "meta.desc": "Honest Korean destiny & tarot readings for sleepless nights. Ex-reconciliation, divorce & marriage conflict, 2027 K-Saju, palm reading and today's tarot — 1:1 Telegram reading, from $3.99.",
     "brand.name": "ONWOL",
     "brand.sub": "K-Saju & Midnight Tarot",
-    "hours.top.default": "Hours: see notice",
+    "hours.top.default": "24/7 intake · replies in service hours",
     "hours.top.set": "Hours · {hours}",
-    "hours.sentence.default": "Hours are posted in the notice.",
+    "hours.sentence.default": "Open 24/7 — replies in order during service hours.",
     "hours.sentence.set": "Hours: {hours}",
-
-    "hero.eyebrow": "🌙 Instant 1:1 web chat · ✈️ 24/7 Telegram auto-oracle",
+    "hero.eyebrow": "✈️ 1:1 Telegram reading · open 24/7",
     "hero.sub": "K-Saju & Midnight Tarot",
     "hero.title": "ONWOL",
     "hero.lede": "Honest Korean destiny & tarot readings for <b>sleepless nights</b>.<br>From <b>ex-reconciliation</b> and private <b>divorce &amp; marriage conflict</b> to your <b>2027 K-Saju forecast</b> and <b>today's tarot</b>.<br>No vague comfort — one sharp line that fits your story.",
-    "hero.cta.web": "💬 Chat 1:1 on the web · No app needed",
-    "hero.cta.tg": "✈️ 24/7 Telegram auto-oracle bot",
+    "hero.cta.tg": "✈️ Start 1:1 reading on Telegram",
     "hero.cta.menu": "View menu & pricing",
     "trust.1": "Private 1:1",
     "trust.2": "First reply within 10 min (hours)",
     "trust.3": "From $3.99",
-
     "concerns.kicker": "FOR YOU",
     "concerns.title": "Don't sit on these worries alone",
-    "concerns.desc": "Written for hearts in their 30s–50s. Whatever it is, we talk only privately — via web 1:1 chat or the Telegram bot.",
+    "concerns.desc": "Written for hearts in their 30s–50s. Whatever it is, we talk only privately — 1:1 on Telegram.",
     "c1.pill": "Top concern",
     "c1.title": "Ex-Reconciliation · What They Really Think",
     "c1.desc": "Will they still think of me? Should I reach out first? No false hope — we read <b>whether to wait or let go</b>, and when to reach out.",
@@ -1347,7 +1169,6 @@ var I18N = {
     "c3.desc": "Money, work, relationships. Based on your birth date &amp; time, we map the first and second half of 2027 — months to watch and months to move.",
     "c4.title": "Today's Tarot · Palm Line",
     "c4.desc": "Stuck before a choice? A light one-line remedy from a card and a palm.",
-
     "menu.kicker": "MENU",
     "menu.title": "Three tiers for the size of your question",
     "menu.desc": "From a quick one-liner to a full 2027 outlook. Every reading is delivered as private 1:1 text.",
@@ -1384,7 +1205,6 @@ var I18N = {
     "plan.monthly.title": "12-Month 2027 Text Almanac",
     "plan.monthly.desc": "January to December 2027 — what each month brings and what to watch for, one month at a time.",
     "plan.monthly.cta": "Add to my reading",
-
     "sub.kicker": "DAILY ORACLE",
     "sub.title": "Every morning at 8 — today's oracle at your door",
     "sub.desc": "Just your birth date — get a personalized reading every morning, by email or Telegram.",
@@ -1408,25 +1228,19 @@ var I18N = {
     "sub.a.f3": "🎁 <b>FREE 2027 K-Saju (Jeongmi) Forecast included</b>",
     "sub.a.f4": "Cancel anytime · billed once a year",
     "sub.a.cta": "Get the Annual Pass — $39.99 / yr",
-
     "steps.kicker": "HOW IT WORKS",
     "steps.title": "Three steps to start",
     "steps.s1.t": "Pick a menu",
-    "steps.s1.d": "Tap any menu above and it is selected automatically in the <b>web chat panel</b> below.",
-    "steps.s2.t": "Apply via web chat or Telegram",
-    "steps.s2.d": "Fill in your <b>birth date/time, one-line worry and depositor name</b> (optional palm photo) in the web chat panel — or just follow the Telegram bot buttons.",
+    "steps.s1.d": "Tap any menu above and it is selected automatically in the <b>Telegram reading card</b> below.",
+    "steps.s2.t": "Continue on Telegram",
+    "steps.s2.d": "Open the Telegram bot (<b>@onwol_saju_bot</b>) with the card button and send your <b>birth date/time and one-line worry</b> (optional palm photo). The bank account or Buy Me a Coffee payment details are in the card too.",
     "steps.s3.t": "Pay → receive your text report",
     "steps.s3.d": "Once payment is confirmed, we answer in order. <b>$3.99 gets a first reply within 10 minutes</b> during service hours.",
-
-    "chat.kicker": "LIVE 1:1",
-    "chat.title": "Start your 1:1 reading right here",
-    "chat.desc": "No app needed — apply from this screen. Send your details and the payment guide appears instantly.",
-    "chat.head.name": "ONWOL 1:1 Web Chat",
-    "chat.head.sub": "No app · apply right here",
-    "chat.badge.demo": "🧪 Demo",
-    "chat.badge.live": "🟢 Live",
-    "chat.mode.demo": "🧪 Demo preview mode — Supabase is not connected, so nothing is being saved. Your input is not sent anywhere; only a sample reply is shown below.",
-    "chat.mode.live": "🟢 Live intake — your details are stored only for this reading.",
+    "chat.kicker": "TELEGRAM 1:1",
+    "chat.title": "Start your 1:1 reading on Telegram",
+    "chat.desc": "No app to install — your 1:1 reading happens right in the Telegram bot (@onwol_saju_bot). Pick a menu, then open Telegram with the button below and send your question.",
+    "chat.head.name": "ONWOL Telegram 1:1",
+    "chat.head.sub": "@onwol_saju_bot · open 24/7",
     "chat.step1": "1. Choose your reading",
     "chat.chip.taro": "Tarot · Ex · One-line worry",
     "chat.chip.taro.s": "1 core question · 1 reply · $3.99",
@@ -1440,103 +1254,33 @@ var I18N = {
     "chat.chip.daily_monthly.s": "Every morning · email/Telegram · $4.99/mo",
     "chat.chip.daily_annual": "Daily Oracle · Annual Pass",
     "chat.chip.daily_annual.s": "Save 33% · free 2027 forecast · $39.99/yr",
-    "chat.lbl.birth": "2. Birth date",
-    "chat.birth.req.req": "(required)",
-    "chat.birth.req.opt": "(optional)",
-    "chat.lbl.cal": "Solar / Lunar",
-    "cal.solar": "Solar",
-    "cal.lunar": "Lunar",
-    "chat.lbl.time": "Birth time",
-    "chat.lbl.timeOpt": "(optional)",
-    "chat.unknownTime": "I don't know my birth time",
-    "chat.lbl.question": "3. Your worry in one line",
-    "chat.lbl.questionOpt": "(one core question)",
-    "chat.lbl.questionSub": "(optional)",
-    "chat.lbl.email": "Email address",
-    "chat.lbl.emailReq": "(required for subscription · sent every morning)",
-    "chat.lbl.depositor": "4. Depositor name",
-    "chat.lbl.depositorHint": "(name shown on your payment)",
-    "chat.lbl.photo": "5. Palm photo",
-    "chat.lbl.photoOpt": "(optional · one bright, straight-on palm photo)",
-    "chat.consent": "I agree that my birth data, worry and palm photo are used only for this reading and never shared. This is a reference reading, not legal or medical advice.",
-    "chat.send": "Send my request",
-    "chat.reset": "New request (reset)",
-    "chat.privacy": "Your details are used only for this reading and never shared. Requests on this screen are a reference reading, not legal or medical advice.",
-    "ph.question.taro": "e.g. Will my ex reach out again?",
-    "ph.question.daeun": "e.g. Should I change jobs in 2027? (optional)",
-    "ph.question.full": "e.g. Married 12 years — stay or not?",
-    "ph.question.monthly": "e.g. Which months should I watch in 2027? (optional)",
-    "ph.question.daily_monthly": "e.g. What weighs on you lately? (optional)",
-    "ph.question.daily_annual": "e.g. What weighs on you lately? (optional)",
-    "ph.depositor": "e.g. Alex Kim",
-    "photo.selected": "🖐️ Attached: {name}",
-    "err.birth": "Please enter your birth date.",
-    "err.question": "Please write your worry in one line (one core question).",
-    "err.email": "Please enter a valid email address.",
-    "err.depositor": "Please enter the depositor name.",
-    "err.consent": "Please tick the consent box.",
-    "err.live": "Connection failed. Please try again in a moment.",
-    "toast.tg": "Telegram bot is being connected",
-    "toast.photoBig": "Please attach one image under 8 MB",
-    "toast.photoBad": "Couldn't read the photo — continuing without it",
-    "toast.sentDemo": "Demo request — nothing was sent",
-    "toast.sentLive": "Received! Check the payment guide",
-    "toast.reset": "Reset for a new request",
-    "chat.welcome": "Hi, this is ONWOL 🌙\nPick a menu below, then send your birth date/time, one-line worry and depositor name. Once payment is confirmed, your reading arrives in this chat.\n(For subscription menus, please add your email address.)",
-    "chat.sys.demo": "🧪 Demo mode — nothing was sent or saved. Below is a sample reply.",
-    "chat.sys.live": "✅ Request received · ID {id}",
-    "sum.header": "🌙 Web request",
-    "sum.menu": "Menu",
-    "sum.birth": "Birth date/time",
-    "sum.question": "Worry in one line",
-    "sum.email": "Email",
-    "sum.depositor": "Depositor",
-    "sum.photo": "Palm photo",
-    "sum.none": "none",
-    "sum.unknown": "time unknown",
-    "cal.short.solar": "Solar",
-    "cal.short.lunar": "Lunar",
-    "chat.demoReply.taro": "Rather than being completely over it, they are holding on out of pride — afraid of being rejected if they reach out first. Don't break the silence this week with a long emotional message or a fishing check-in. Leave one beat of space; that's when a crack appears on their side and the timing opens.\n\n🧪 Demo sample reply — real readings vary with your birth data and question.",
-    "chat.demoReply.daeun": "2027 (the Jeongmi year) rewards clearing out what you've been putting off and laying a new board. Focus on strengthening in H1 rather than pushing; around July–August a wobblier month arrives — hold big decisions. Stop money leaks first, and review one long-standing commitment in your relationships.\n\n🧪 Demo sample reply — real readings are based on your birth date & time.",
-    "chat.demoReply.full": "Your natal chart carries a strong inward, accumulating energy — and 2027 is the year what's been stored inside finally comes out. Your palm's heart line runs long but breaks once midway: the core of your worry is less about how long you've endured and more about re-setting what you actually want. In short, rather than pushing for an answer now, step back and set your own criteria — that turns the 2027 current to your side.\n\n🧪 Demo sample reply — real reports depend on your birth data, palm photo and worry.",
-    "chat.demoReply.monthly": "Looking ahead at 2027 month by month: March and September are move-months, while June and December call for caution. The 12-month almanac gives you one line for each month from January to December.\n\n🧪 Demo sample reply — real readings depend on your birth data.",
-    "chat.demoReply.daily_monthly": "With the ONWOL Daily subscription you get, every morning at 8:00 KST, today's K-Saju energy from your birth date, one tarot card (image included) and a 3-line money / love / timing note — by email or Telegram. Cancel anytime.\n\n🧪 Demo sample reply — real subscriptions start after payment is confirmed.",
-    "chat.demoReply.daily_annual": "The Annual Pass gives you a whole year of the daily morning oracle at 33% off — $39.99 (about $3.33/mo) — and includes the 2027 K-Saju forecast report free. Delivered every morning at 8:00 KST by email or Telegram. Cancel anytime.\n\n🧪 Demo sample reply — real subscriptions start after payment is confirmed.",
-
+    "chat.privacy": "Your Telegram conversation is used only for this reading and never shared. This is a reference reading, not legal or medical advice.",
     "pay.title": "Payment",
     "pay.amount": "Amount",
-    "pay.depositor": "Depositor",
     "pay.bankLabel": "Bank transfer",
-    "pay.linkBtn": "Open payment link",
-    "pay.subLinkBtn": "Open subscription link",
-    "pay.globalBtn": "Pay {price} securely ↗",
-    "pay.unset": "Payment details (account or link) are not connected yet. Your request is saved — the operator will send instructions here after checking.",
-    "pay.note": "Please use the same depositor name. Once payment is confirmed, your reading arrives on this screen.",
-    "pay.noteSub": "You can cancel your subscription anytime. It is sent every morning at 8:00 KST; cancellation steps are included with your payment confirmation.",
-    "pay.polling": "Waiting for reply…",
-
+    "pay.note": "Pay securely on Buy Me a Coffee, then send your birth date & time and question to @onwol_saju_bot on Telegram. Your reading arrives on Telegram once payment is confirmed.",
+    "pay.noteSub": "Subscribe on Buy Me a Coffee — cancel anytime. Sent every morning at 8:00 KST by email or Telegram. After paying, send your email address to @onwol_saju_bot.",
     "sign": "— ONWOL",
-    "preview.kicker": "PREVIEW",
+    "preview.kicker": "SAMPLE",
     "preview.title": "This is the tone you'll get",
     "preview.desc": "No vague “something good will happen.” These are samples based on fictional questions.",
     "preview.tab.reunion": "💔 Ex-Reconciliation",
     "preview.tab.divorce": "🏠 Divorce · Conflict",
     "preview.qlabel": "Client (fictional question)",
-    "preview.reunion.small": "Web 1:1 chat · Reunion sample",
+    "preview.reunion.small": "Telegram 1:1 · Reunion sample",
     "preview.reunion.q": "It's been three months since we broke up. What does he think of me now? Should I reach out first?",
     "preview.reunion.a": "Rather than being completely over it, they are holding on out of pride — afraid of being rejected if they reach out first.\n\nDon't break the silence this week with a long emotional message or a fishing check-in. Let go of the urge to get an answer right now and leave one beat of space — that's when a crack appears on their side and the timing to reconnect opens.",
-    "preview.divorce.small": "Web 1:1 chat · Divorce & conflict sample",
+    "preview.divorce.small": "Telegram 1:1 · Divorce & conflict sample",
     "preview.divorce.q": "Married 12 years, and we haven't really talked in a long time. I don't know whether to stay or end it.",
     "preview.divorce.a": "What weighs on you most is the pressure to decide today whether to stay or leave.\n\nRight now it is less that love collapsed all at once, and more that accumulated grievances and role fatigue have blocked the conversation. Hold the big decision for a moment; this week, instead of blaming the other, write down just one thing you truly cannot bear. At the turning point toward 2027, it becomes much clearer which — staying or leaving — lets you breathe.\n\n(This reading is for emotional clarity and reference, not legal advice.)",
     "preview.tag.reunion": "$3.99 · One-line advice sample",
     "preview.tag.divorce": "Worry counseling sample",
     "preview.note": "※ Real answers vary with your question and birth data. These are fictional examples.",
     "preview.disclaimer": "This reading is a reference for emotional clarity and entertainment based on East Asian destiny studies, tarot and palmistry — it does not replace legal, property, custody or medical advice.",
-
     "notes.kicker": "GOOD TO KNOW",
     "notes.title": "Before you ask",
     "notes.n1.t": "💬 How it works",
-    "notes.n1.d": "It runs only through web 1:1 chat or the Telegram bot. No in-person or phone calls, and your conversation is never visible to other clients.",
+    "notes.n1.d": "It runs only as a private 1:1 chat with the Telegram bot (<b>@onwol_saju_bot</b>). No in-person or phone calls, and your conversation is never visible to other clients.",
     "notes.n2.t": "⏰ Response time",
     "notes.n2.d": "<b>$3.99</b> gets a <b>first reply within 10 minutes</b> during service hours (1 core question · 1 reply). $7.99 and $14.99 are answered in order of receipt; timing is noted when you apply. {hours}",
     "notes.n3.t": "🖐️ Sending a palm photo",
@@ -1545,39 +1289,45 @@ var I18N = {
     "notes.n4.d": "The <b>Daily Oracle subscription</b> is sent every morning at 8:00 KST by email or Telegram. Cancel anytime — just add your email address when subscribing.",
     "notes.n5.t": "⚖️ Before big decisions",
     "notes.n5.d": "For major decisions such as divorce, property division or custody, use this only as <b>emotional clarity and a reference — not legal or medical advice</b>. For legal matters, consult a lawyer, legal aid service or other professional.",
-
     "footer.disclaimer": "This reading is <b>a reference for emotional clarity and entertainment based on East Asian destiny studies (myeongri), tarot and palmistry — it does not replace medical, legal or financial advice.</b><br>For major decisions such as divorce, property division or custody, use it only as <b>emotional support and a reference</b>. For legal, property, custody or medical matters, please consult a lawyer, legal aid service or other professional. Decisions and responsibility for them rest with you.",
     "footer.copy": "© 2026 ONWOL",
-    "sticky.small": "Web 1:1 · Telegram 24/7",
-    "sticky.b": "From $3.99 · Open today",
-    "sticky.btn": "Start chat"
+    "sticky.small": "Telegram 1:1 · open 24/7",
+    "sticky.b": "From $3.99 · open 24/7",
+    "sticky.btn": "Telegram chat",
+    "hero.cta.card": "Menu & payment guide",
+    "pay.noteIntl": "Pay securely on Buy Me a Coffee, then send your birth date & time and question to @onwol_saju_bot on Telegram. Your reading arrives on Telegram once payment is confirmed.",
+    "pay.noteIntlSub": "Subscribe on Buy Me a Coffee — cancel anytime. Sent every morning at 8:00 KST by email or Telegram. After paying, send your email address to @onwol_saju_bot.",
+    "pay.bmcBtn": "☕ Buy Me a Coffee — Pay {price} ↗",
+    "pay.bmcSubBtn": "☕ Buy Me a Coffee — Subscribe {price} ↗",
+    "tg.selected.label": "Selected reading",
+    "tg.cta": "✈️ Start on Telegram — @onwol_saju_bot",
+    "tg.ctaNote": "Opens the Telegram chat. Send your selected menu, birth date & time, your question in one line, and an optional palm photo.",
+    "tg.promise.title": "Our promise",
+    "tg.p1": "Long, thoughtful answers of 500–1,200+ characters",
+    "tg.p2": "Follow-up questions welcome",
+    "tg.p3": "Open 24/7"
   },
-
   ru: {
     "meta.title": "ONWOL — К-Саджу и Ночное Таро | Честные разборы судьбы и Таро для бессонных ночей",
-    "meta.desc": "Честные разборы судьбы и Таро для бессонных ночей. Возврат бывшего, развод и семейные конфликты, прогноз К-Саджу на 2027, линия ладони и Таро на сегодня — чат 1:1 или бот Telegram, от $3.99.",
-    "notice.preview": "Режим предпросмотра — Supabase не подключён, заявки пока не сохраняются",
+    "meta.desc": "Честные разборы судьбы и Таро для бессонных ночей. Возврат бывшего, развод и семейные конфликты, прогноз К-Саджу на 2027, линия ладони и Таро на сегодня — консультация 1:1 в Telegram, от $3.99.",
     "brand.name": "ONWOL",
     "brand.sub": "К-Саджу и Ночное Таро",
-    "hours.top.default": "Часы работы: см. объявление",
+    "hours.top.default": "Приём 24/7 · ответ в рабочие часы",
     "hours.top.set": "Часы · {hours}",
-    "hours.sentence.default": "Часы работы указаны в объявлении.",
+    "hours.sentence.default": "Приём заявок 24/7 — отвечаем по очереди в рабочие часы.",
     "hours.sentence.set": "Часы работы: {hours}",
-
-    "hero.eyebrow": "🌙 Чат 1:1 прямо на сайте · ✈️ Авто-оракул в Telegram 24/7",
+    "hero.eyebrow": "✈️ Консультация 1:1 в Telegram · приём 24/7",
     "hero.sub": "К-Саджу и Ночное Таро",
     "hero.title": "ONWOL",
     "hero.lede": "Честные разборы судьбы и Таро для <b>бессонных ночей</b>.<br>От <b>возврата бывшего</b> и <b>развода · семейных конфликтов</b> до <b>прогноза саджу на 2027</b> и <b>Таро на сегодня</b>.<br>Без пустых утешений — одна точная строка под вашу историю.",
-    "hero.cta.web": "💬 Чат 1:1 на сайте · Без приложения",
-    "hero.cta.tg": "✈️ Бот-оракул в Telegram 24/7",
+    "hero.cta.tg": "✈️ Начать консультацию 1:1 в Telegram",
     "hero.cta.menu": "Меню и цены",
     "trust.1": "Приватно 1:1",
     "trust.2": "Первый ответ до 10 минут (в часы работы)",
     "trust.3": "От $3.99",
-
     "concerns.kicker": "FOR YOU",
     "concerns.title": "Не оставайтесь со своей тревогой наедине",
-    "concerns.desc": "Рассчитано на людей 30–50 лет. Любой разговор — только наедине: в веб-чате 1:1 или в боте Telegram.",
+    "concerns.desc": "Рассчитано на людей 30–50 лет. Любой разговор — только наедине, в Telegram 1:1.",
     "c1.pill": "Запрос №1",
     "c1.title": "Возврат бывшего · Что он(а) чувствует",
     "c1.desc": "Он(а) ещё вспоминает? Стоит ли написать первым? Без ложной надежды — разберём, <b>ждать или отпустить</b>, и когда написать.",
@@ -1587,7 +1337,6 @@ var I18N = {
     "c3.desc": "Деньги, работа, отношения. По дате и времени рождения покажем течение 2027 года: месяцы осторожности и месяцы действий.",
     "c4.title": "Таро на сегодня · Линия ладони",
     "c4.desc": "Когда не можете выбрать — лёгкий совет в одну строку по карте и ладони.",
-
     "menu.kicker": "MENU",
     "menu.title": "Три формата — под размер вашего вопроса",
     "menu.desc": "От короткого ответа до полного прогноза на 2027 год. Все консультации — текстом 1:1.",
@@ -1624,7 +1373,6 @@ var I18N = {
     "plan.monthly.title": "Помесячный альманах 2027",
     "plan.monthly.desc": "С января по декабрь 2027: что приносит каждый месяц и чего остерегаться — по абзацу на месяц.",
     "plan.monthly.cta": "Добавить",
-
     "sub.kicker": "DAILY ORACLE",
     "sub.title": "Каждое утро в 8 — ваш оракул на сегодня",
     "sub.desc": "Нужна только дата рождения — получайте личный разбор каждое утро по Email или в Telegram.",
@@ -1648,25 +1396,19 @@ var I18N = {
     "sub.a.f3": "🎁 <b>Разбор 2027 года (Чонми) в подарок</b>",
     "sub.a.f4": "Отмена в любой момент · оплата раз в год",
     "sub.a.cta": "Оформить год — $39.99",
-
     "steps.kicker": "HOW IT WORKS",
     "steps.title": "Три шага до начала",
     "steps.s1.t": "Выберите формат",
-    "steps.s1.d": "Нажмите на формат — он автоматически выберется в <b>чате</b> ниже.",
-    "steps.s2.t": "Заявка в чате или в Telegram",
-    "steps.s2.d": "Укажите <b>дату и время рождения, вопрос в одну строку и имя плательщика</b> (и по желанию фото ладони) в веб-чате — или просто следуйте кнопкам в Telegram-боте.",
+    "steps.s1.d": "Нажмите на формат — он автоматически выберется в <b>карточке консультации в Telegram</b> ниже.",
+    "steps.s2.t": "Продолжите в Telegram",
+    "steps.s2.d": "Откройте бота Telegram (<b>@onwol_saju_bot</b>) кнопкой в карточке и отправьте <b>дату и время рождения, вопрос в одну строку</b> (и по желанию фото ладони). Реквизиты для оплаты тоже в карточке.",
     "steps.s3.t": "Оплата → текстовый отчёт",
     "steps.s3.d": "После подтверждения оплаты отвечаем по очереди. <b>За $3.99 — первый ответ до 10 минут</b> в рабочие часы.",
-
-    "chat.kicker": "LIVE 1:1",
-    "chat.title": "Заявка на разбор 1:1 прямо на сайте",
-    "chat.desc": "Без приложений — всё на этом экране. Отправьте данные, и инструкция по оплате появится сразу.",
-    "chat.head.name": "ONWOL · Чат 1:1",
-    "chat.head.sub": "Без приложений · заявка прямо здесь",
-    "chat.badge.demo": "🧪 Демо",
-    "chat.badge.live": "🟢 Онлайн",
-    "chat.mode.demo": "🧪 Режим предпросмотра — Supabase не подключён, заявки пока не сохраняются. Введённые данные никуда не отправляются; ниже показан только пример ответа.",
-    "chat.mode.live": "🟢 Приём заявок — ваши данные сохраняются только для этого разбора.",
+    "chat.kicker": "TELEGRAM 1:1",
+    "chat.title": "Начните консультацию 1:1 в Telegram",
+    "chat.desc": "Без установки приложений — консультация 1:1 проходит прямо в боте Telegram (@onwol_saju_bot). Выберите формат, откройте Telegram кнопкой ниже и отправьте вопрос.",
+    "chat.head.name": "ONWOL · Telegram 1:1",
+    "chat.head.sub": "@onwol_saju_bot · приём 24/7",
     "chat.step1": "1. Выберите формат консультации",
     "chat.chip.taro": "Таро · Возврат · Вопрос одной строкой",
     "chat.chip.taro.s": "1 главный вопрос · 1 ответ · $3.99",
@@ -1680,103 +1422,33 @@ var I18N = {
     "chat.chip.daily_monthly.s": "Каждое утро · Email/Telegram · $4.99/мес",
     "chat.chip.daily_annual": "Ежедневный оракул · год",
     "chat.chip.daily_annual.s": "–33% · прогноз 2027 в подарок · $39.99/год",
-    "chat.lbl.birth": "2. Дата рождения",
-    "chat.birth.req.req": "(обязательно)",
-    "chat.birth.req.opt": "(необязательно)",
-    "chat.lbl.cal": "Солнечный / Лунный",
-    "cal.solar": "Солнечный",
-    "cal.lunar": "Лунный",
-    "chat.lbl.time": "Время рождения",
-    "chat.lbl.timeOpt": "(необяз.)",
-    "chat.unknownTime": "Не знаю время рождения",
-    "chat.lbl.question": "3. Вопрос одной строкой",
-    "chat.lbl.questionOpt": "(один главный вопрос)",
-    "chat.lbl.questionSub": "(необязательно)",
-    "chat.lbl.email": "Email",
-    "chat.lbl.emailReq": "(обязательно для подписки · каждое утро)",
-    "chat.lbl.depositor": "4. Имя плательщика",
-    "chat.lbl.depositorHint": "(имя, указанное при оплате)",
-    "chat.lbl.photo": "5. Фото ладони",
-    "chat.lbl.photoOpt": "(по желанию · одно чёткое фото ладони)",
-    "chat.consent": "Я согласен(на), что дата рождения, вопрос и фото ладони используются только для консультации и не передаются третьим лицам. Это ориентировочный разбор, а не юридическая или медицинская помощь.",
-    "chat.send": "Отправить заявку",
-    "chat.reset": "Новая заявка (сброс)",
-    "chat.privacy": "Ваши данные используются только для консультации и не передаются третьим лицам. Разбор на этом экране — ориентир, а не юридическая или медицинская помощь.",
-    "ph.question.taro": "Напр.: Напишет ли бывший?",
-    "ph.question.daeun": "Напр.: Стоит ли менять работу в 2027? (необяз.)",
-    "ph.question.full": "Напр.: В браке 12 лет — оставаться ли?",
-    "ph.question.monthly": "Напр.: Какие месяцы 2027 опасны? (необяз.)",
-    "ph.question.daily_monthly": "Напр.: Что вас сейчас тревожит? (необяз.)",
-    "ph.question.daily_annual": "Напр.: Что вас сейчас тревожит? (необяз.)",
-    "ph.depositor": "Например: Анна",
-    "photo.selected": "🖐️ Прикреплено: {name}",
-    "err.birth": "Укажите дату рождения.",
-    "err.question": "Напишите вопрос в одну строку (один главный вопрос).",
-    "err.email": "Укажите корректный email.",
-    "err.depositor": "Укажите имя плательщика.",
-    "err.consent": "Отметьте согласие на обработку данных.",
-    "err.live": "Не удалось отправить. Попробуйте ещё раз чуть позже.",
-    "toast.tg": "Бот Telegram скоро подключится",
-    "toast.photoBig": "Прикрепите одно изображение меньше 8 МБ",
-    "toast.photoBad": "Не удалось прочитать фото — продолжаем без него",
-    "toast.sentDemo": "Демо-заявка — ничего не отправлено",
-    "toast.sentLive": "Заявка принята! Посмотрите инструкцию по оплате",
-    "toast.reset": "Готово для новой заявки",
-    "chat.welcome": "Здравствуйте, это ONWOL 🌙\nВыберите формат ниже и отправьте дату и время рождения, вопрос в одну строку и имя плательщика. После подтверждения оплаты ответ придёт в этот чат.\n(Для подписки укажите email.)",
-    "chat.sys.demo": "🧪 Демо-режим — ничего не отправлено и не сохранено. Ниже пример ответа.",
-    "chat.sys.live": "✅ Заявка принята · № {id}",
-    "sum.header": "🌙 Заявка с сайта",
-    "sum.menu": "Формат",
-    "sum.birth": "Дата и время рождения",
-    "sum.question": "Вопрос",
-    "sum.email": "Email",
-    "sum.depositor": "Плательщик",
-    "sum.photo": "Фото ладони",
-    "sum.none": "нет",
-    "sum.unknown": "время неизвестно",
-    "cal.short.solar": "Солн.",
-    "cal.short.lunar": "Лун.",
-    "chat.demoReply.taro": "Чувства у него ещё не угасли — скорее он держится из гордости, боясь отказа, если напишет первым. На этой неделе не нарушайте тишину длинными признаниями или нарочитыми «как дела?». Оставьте паузу — тогда с его стороны появится трещина и откроется окно для контакта.\n\n🧪 Демо-ответ для примера — настоящий разбор зависит от даты рождения и вопроса.",
-    "chat.demoReply.daeun": "2027 год (Чонми) — время расчистить отложенное и перестроить доску. В первом полугодии сосредоточьтесь на укреплении, а не на рывках; в июле–августе возможен нестабильный месяц — большие решения отложите. Сначала перекройте утечки в деньгах и пересмотрите одно давнее обещание в отношениях.\n\n🧪 Демо-ответ для примера — настоящий разбор строится по вашей дате рождения.",
-    "chat.demoReply.full": "Ваш натальный саджу несёт сильную энергию накопления внутрь, и 2027 год — время, когда накопленное выходит наружу. Линия сердца на ладони длинная, но с одним разрывом посередине: суть вашего вопроса не в том, сколько вы терпели, а в том, чтобы заново задать собственное направление. Если коротко — не давите, чтобы получить ответ, а отступите на шаг и задайте свои критерии: так течение 2027 года станет работать на вас.\n\n🧪 Демо-ответ для примера — настоящий разбор зависит от даты рождения, фото ладони и вопроса.",
-    "chat.demoReply.monthly": "Если смотреть 2027 год по месяцам: март и сентябрь — месяцы действий, июнь и декабрь — осторожности. В альманахе вы получите по одной строке на каждый месяц с января по декабрь.\n\n🧪 Демо-ответ для примера — настоящий разбор зависит от даты рождения.",
-    "chat.demoReply.daily_monthly": "С подпиской ONWOL Daily каждое утро в 8:00 KST вы получаете: личную энергию дня по К-Саджу, 1 карту Таро (с изображением) и 3 строки — деньги, любовь, осторожность. По Email или в Telegram. Отмена в любой момент.\n\n🧪 Демо-ответ для примера — реальная подписка начинается после подтверждения оплаты.",
-    "chat.demoReply.daily_annual": "Годовой абонемент — это тот же утренний оракул на целый год со скидкой 33%: $39.99 (около $3.33/мес) и разбор 2027 года (Чонми) в подарок. Каждое утро в 8:00 KST по Email или в Telegram. Отмена в любой момент.\n\n🧪 Демо-ответ для примера — реальная подписка начинается после подтверждения оплаты.",
-
+    "chat.privacy": "Переписка в Telegram используется только для консультации и не передаётся третьим лицам. Это ориентир, а не юридическая или медицинская помощь.",
     "pay.title": "Оплата",
     "pay.amount": "Сумма",
-    "pay.depositor": "Плательщик",
     "pay.bankLabel": "Банковский счёт",
-    "pay.linkBtn": "Открыть ссылку на оплату",
-    "pay.subLinkBtn": "Открыть ссылку на подписку",
-    "pay.globalBtn": "Оплатить {price} ↗",
-    "pay.unset": "Платёжные реквизиты (счёт или ссылка) пока не подключены. Заявка сохранена — оператор пришлёт инструкцию на этот экран после проверки.",
-    "pay.note": "Укажите то же имя плательщика. После подтверждения оплаты ответ появится на этом экране.",
-    "pay.noteSub": "Подписку можно отменить в любой момент. Рассылка приходит каждое утро в 8:00 KST; инструкция по отмене придёт вместе с подтверждением оплаты.",
-    "pay.polling": "Ждём ответа…",
-
+    "pay.note": "Оплатите на Buy Me a Coffee, затем отправьте дату и время рождения и вопрос в @onwol_saju_bot в Telegram. Разбор придёт в Telegram после подтверждения оплаты.",
+    "pay.noteSub": "Оформите подписку на Buy Me a Coffee — отмена в любой момент. Рассылка каждое утро в 8:00 KST по Email или в Telegram. После оплаты отправьте email в @onwol_saju_bot.",
     "sign": "— ONWOL",
-    "preview.kicker": "PREVIEW",
+    "preview.kicker": "ПРИМЕР",
     "preview.title": "Так звучит наш ответ",
     "preview.desc": "Никаких общих «всё будет хорошо». Это примеры на вымышленные вопросы.",
     "preview.tab.reunion": "💔 Возврат бывшего",
     "preview.tab.divorce": "🏠 Развод · конфликты",
     "preview.qlabel": "Клиент (вымышленный вопрос)",
-    "preview.reunion.small": "Чат 1:1 · пример «Возврат»",
+    "preview.reunion.small": "Telegram 1:1 · пример «Возврат»",
     "preview.reunion.q": "Прошло три месяца после расставания. Что он сейчас обо мне думает? Стоит ли мне написать первой?",
     "preview.reunion.a": "Чувства у него ещё не угасли — скорее он держится из гордости, боясь получить отказ, если напишет первым.\n\nНа этой неделе не нарушайте тишину длинными признаниями или нарочитыми «как дела?». Отпустите желание получить ответ прямо сейчас и оставьте паузу — тогда с его стороны появится трещина и откроется окно для контакта.",
-    "preview.divorce.small": "Чат 1:1 · пример «Развод и конфликты»",
+    "preview.divorce.small": "Telegram 1:1 · пример «Развод и конфликты»",
     "preview.divorce.q": "В браке 12 лет, и мы давно не разговариваем. Не знаю, оставаться ли или всё закончить.",
     "preview.divorce.a": "Сейчас сильнее всего давит ощущение, что решить — оставаться или уходить — нужно уже сегодня.\n\nТекущее состояние похоже не на внезапный обвал чувств, а на застой: обиды и усталость от ролей накопились, и разговор застопорился. Большое решение пока отложите; на этой неделе, вместо обвинений в адрес другого, выпишите одну вещь, которую вы действительно не можете вынести. На переломе к 2027 году станет намного яснее, что даёт вам вздохнуть — остаться или завершить.\n\n(※ Этот разбор — для эмоциональной разгрузки и ориентира, а не юридическая консультация.)",
     "preview.tag.reunion": "$3.99 · Пример совета в одну строку",
     "preview.tag.divorce": "Пример по житейской проблеме",
     "preview.note": "※ Настоящий ответ зависит от вопроса и даты рождения. Это вымышленный пример.",
     "preview.disclaimer": "Этот разбор — ориентир для эмоциональной разгрузки и развлечения на основе восточной астрологии, Таро и хиромантии; он не заменяет юридическую, имущественную или медицинскую консультацию.",
-
     "notes.kicker": "GOOD TO KNOW",
     "notes.title": "Перед консультацией",
     "notes.n1.t": "💬 Как проходит",
-    "notes.n1.d": "Только чат 1:1 на сайте или бот Telegram. Никаких личных встреч и звонков; ваш разговор не виден другим клиентам.",
+    "notes.n1.d": "Только личный чат 1:1 с ботом Telegram (<b>@onwol_saju_bot</b>). Никаких личных встреч и звонков; ваш разговор не виден другим клиентам.",
     "notes.n2.t": "⏰ Время ответа",
     "notes.n2.d": "<b>$3.99</b> — <b>первый ответ до 10 минут</b> в рабочие часы (1 главный вопрос · 1 ответ). На $7.99 и $14.99 отвечаем по очереди; срок сообщаем при приёме заявки. {hours}",
     "notes.n3.t": "🖐️ Как прислать фото ладони",
@@ -1785,12 +1457,23 @@ var I18N = {
     "notes.n4.d": "<b>Подписка Daily Oracle</b> приходит каждое утро в 8:00 KST по Email или в Telegram. Отменить можно в любой момент — при оформлении укажите email.",
     "notes.n5.t": "⚖️ Перед важными решениями",
     "notes.n5.d": "При серьёзных решениях (развод, раздел имущества, опека) используйте разбор только как <b>эмоциональную поддержку и ориентир, а не юридическую или медицинскую консультацию</b>. По правовым вопросам обращайтесь к юристу или в службу правовой помощи.",
-
     "footer.disclaimer": "Этот разбор — <b>ориентир для эмоциональной разгрузки и развлечения на основе восточной астрологии (мёнри), Таро и хиромантии; он не заменяет медицинскую, юридическую или финансовую консультацию.</b><br>При серьёзных решениях (развод, раздел имущества, опека) используйте его только как <b>эмоциональную поддержку и ориентир</b>. По правовым, имущественным или медицинским вопросам обращайтесь к юристу, в службу правовой помощи или к другим специалистам. Ответственность за решения остаётся за вами.",
     "footer.copy": "© 2026 ONWOL",
-    "sticky.small": "Чат 1:1 · Telegram 24/7",
-    "sticky.b": "От $3.99 · приём сегодня",
-    "sticky.btn": "Начать чат"
+    "sticky.small": "Telegram 1:1 · приём 24/7",
+    "sticky.b": "От $3.99 · приём 24/7",
+    "sticky.btn": "Чат в Telegram",
+    "hero.cta.card": "Меню и оплата",
+    "pay.noteIntl": "Оплатите на Buy Me a Coffee, затем отправьте дату и время рождения и вопрос в @onwol_saju_bot в Telegram. Разбор придёт в Telegram после подтверждения оплаты.",
+    "pay.noteIntlSub": "Оформите подписку на Buy Me a Coffee — отмена в любой момент. Рассылка каждое утро в 8:00 KST по Email или в Telegram. После оплаты отправьте email в @onwol_saju_bot.",
+    "pay.bmcBtn": "☕ Buy Me a Coffee — оплатить {price} ↗",
+    "pay.bmcSubBtn": "☕ Buy Me a Coffee — оформить {price} ↗",
+    "tg.selected.label": "Выбранный формат",
+    "tg.cta": "✈️ Начать в Telegram — @onwol_saju_bot",
+    "tg.ctaNote": "Откроется чат в Telegram. Отправьте выбранный формат, дату и время рождения, вопрос в одну строку и по желанию фото ладони.",
+    "tg.promise.title": "Наши принципы",
+    "tg.p1": "Развёрнутые ответы от 500 до 1 200+ знаков",
+    "tg.p2": "Уточняющие вопросы приветствуются",
+    "tg.p3": "Приём заявок 24/7"
   }
 };
 
@@ -1799,12 +1482,12 @@ var I18N = {
 
   /* ---------- 상품 정의 ---------- */
   var MENUS = {
-    taro:          { birthRequired:false, questionRequired:true,  sub:null,      pnum:{ko:"2,900",  intl:"$3.99"},  price:{ko:"2,900원",  en:"$3.99",          ru:"$3.99"} },
-    daeun:         { birthRequired:true,  questionRequired:false, sub:null,      pnum:{ko:"4,900",  intl:"$7.99"},  price:{ko:"4,900원",  en:"$7.99",          ru:"$7.99"} },
-    full:          { birthRequired:true,  questionRequired:true,  sub:null,      pnum:{ko:"9,900",  intl:"$14.99"}, price:{ko:"9,900원",  en:"$14.99",         ru:"$14.99"} },
-    monthly:       { birthRequired:true,  questionRequired:false, sub:null,      pnum:{ko:"14,900", intl:"$24.99"}, price:{ko:"14,900원", en:"$24.99",         ru:"$24.99"} },
-    daily_monthly: { birthRequired:true,  questionRequired:false, sub:"monthly", pnum:{ko:"4,900",  intl:"$4.99"},  price:{ko:"월 4,900원", en:"$4.99 / mo",   ru:"$4.99 / мес"} },
-    daily_annual:  { birthRequired:true,  questionRequired:false, sub:"annual",  pnum:{ko:"39,000", intl:"$39.99"}, price:{ko:"연 39,000원", en:"$39.99 / yr",  ru:"$39.99 / год"} }
+    taro:          { sub:null,      pnum:{ko:"2,900",  intl:"$3.99"},  price:{ko:"2,900원",  en:"$3.99",          ru:"$3.99"} },
+    daeun:         { sub:null,      pnum:{ko:"4,900",  intl:"$7.99"},  price:{ko:"4,900원",  en:"$7.99",          ru:"$7.99"} },
+    full:          { sub:null,      pnum:{ko:"9,900",  intl:"$14.99"}, price:{ko:"9,900원",  en:"$14.99",         ru:"$14.99"} },
+    monthly:       { sub:null,      pnum:{ko:"14,900", intl:"$24.99"}, price:{ko:"14,900원", en:"$24.99",         ru:"$24.99"} },
+    daily_monthly: { sub:"monthly", pnum:{ko:"4,900",  intl:"$4.99"},  price:{ko:"월 4,900원", en:"$4.99 / mo",   ru:"$4.99 / мес"} },
+    daily_annual:  { sub:"annual",  pnum:{ko:"39,000", intl:"$39.99"}, price:{ko:"연 39,000원", en:"$39.99 / yr",  ru:"$39.99 / год"} }
   };
   var MENU_NAMES = {
     taro:          { ko:"오늘의 타로 & 고민 한 줄 처방", en:"Today's Tarot & One-Line Advice", ru:"Таро на сегодня и совет в одну строку" },
@@ -1814,46 +1497,35 @@ var I18N = {
     daily_monthly: { ko:"온월 데일리 — 매일 아침 운세 (월간)", en:"ONWOL Daily Oracle — Monthly", ru:"ONWOL Daily — Ежедневный оракул (месяц)" },
     daily_annual:  { ko:"온월 데일리 — 연간 패스", en:"ONWOL Daily Oracle — Annual Pass", ru:"ONWOL Daily — Годовой абонемент" }
   };
-  var PRICE_KRW = { taro:2900, daeun:4900, full:9900, monthly:14900, daily_monthly:4900, daily_annual:39000 };
-  var PRICE_USD = { taro:3.99, daeun:7.99, full:14.99, monthly:24.99, daily_monthly:4.99, daily_annual:39.99 };
+  var MENU_DESC = {
+    taro:          { ko:"핵심 1질문 · 1회 답변 · 영업시간 내 10분 이내",
+                     en:"1 core question · 1 reply · within 10 min (hours)",
+                     ru:"1 главный вопрос · 1 ответ · до 10 минут (в часы работы)" },
+    daeun:         { ko:"생년월일시 기준 2027년 상·하반기 흐름과 조심할 달",
+                     en:"2027 H1/H2 outlook and months to watch, from your birth data",
+                     ru:"2027: полугодия и важные месяцы по дате рождения" },
+    full:          { ko:"사주 원국 + 2027 대운 + 손금 종합 풀이 · 1:1 질의응답 1회",
+                     en:"Natal K-Saju + 2027 forecast + palm reading · one 1:1 follow-up",
+                     ru:"Натальный саджу + прогноз 2027 + ладонь · 1 уточнение" },
+    monthly:       { ko:"2027년 1~12월 월별 흐름 텍스트본",
+                     en:"12-Month 2027 Text Almanac (Jan–Dec)",
+                     ru:"Альманах 2027 по месяцам (янв–дек)" },
+    daily_monthly: { ko:"매일 아침 8시, 오늘의 운세 — 이메일 또는 텔레그램",
+                     en:"Every morning at 8 KST — by email or Telegram",
+                     ru:"Каждое утро в 8:00 — по Email или в Telegram" },
+    daily_annual:  { ko:"1년 내내 매일 아침 운세 + 2027 대운 요약 무료 포함",
+                     en:"A full year of daily mornings + free 2027 forecast",
+                     ru:"Год утренних разборов + прогноз 2027 в подарок" }
+  };
 
   var $ = function(sel, root){ return (root||document).querySelector(sel); };
   var $$ = function(sel, root){ return Array.prototype.slice.call((root||document).querySelectorAll(sel)); };
   function has(v){ return typeof v === "string" && v.trim().length > 0; }
   function trim(v){ return has(v) ? v.trim() : ""; }
-  function escapeHtml(s){
-    return String(s).replace(/[&<>"']/g, function(c){
-      return ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" })[c];
-    });
-  }
 
-  /* ---------- 상태 ---------- */
   var curLang = "ko";
-  var HAS_SUPABASE = has(CONFIG.SUPABASE_URL) && has(CONFIG.SUPABASE_ANON_KEY);
-  var state = { busy:false, demoBusy:false, activeSession:null, pollTimer:null };
-  var photoFile = null;
-
-  var body = document.body;
-  var toastEl = $("#toast"), toastTimer = null;
-  var chatLog = $("#chatLog"), chatForm = $("#chatForm"), chatPanel = $("#chatPanel");
-  var chatStatus = $("#chatStatus"), chatReset = $("#chatReset"), chatSend = $("#chatSend");
-  var chatBadge = $("#chatBadge"), chatModeBanner = $("#chatModeBanner"), payPanel = $("#payPanel");
-  var birthDate = $("#birthDate"), calType = $("#calType"), birthTime = $("#birthTime"), timeUnknown = $("#timeUnknown");
-  var questionInput = $("#question"), questionReq = $("#questionReq"), questionField = $("#questionField");
-  var emailField = $("#emailField"), emailInput = $("#email");
-  var depositorInput = $("#depositor"), consentInput = $("#consent");
-  var photoField = $("#photoField"), palmPhoto = $("#palmPhoto"), palmPhotoName = $("#palmPhotoName");
-
-  function toast(msg){
-    if(!toastEl) return;
-    toastEl.textContent = msg;
-    toastEl.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2800);
-  }
 
   /* ---------- i18n ---------- */
-  function hoursRaw(){ return trim(CONFIG.SERVICE_HOURS); }
   function t(key, extra){
     var dict = I18N[curLang] || I18N.ko;
     var s = dict[key];
@@ -1863,12 +1535,11 @@ var I18N = {
     if(extra){ for(var k in extra) vars[k] = extra[k]; }
     return String(s).replace(/\{(\w+)\}/g, function(m, name){
       if(name === "hours" && vars.hours === undefined){
-        return has(CONFIG.SERVICE_HOURS) ? t("hours.sentence.set", { hours: hoursRaw() }) : t("hours.sentence.default");
+        return has(CONFIG.SERVICE_HOURS) ? t("hours.sentence.set", { hours: trim(CONFIG.SERVICE_HOURS) }) : t("hours.sentence.default");
       }
       return vars[name] !== undefined ? vars[name] : m;
     });
   }
-  function hasKey(key){ return key in (I18N[curLang] || I18N.ko); }
 
   function applyI18n(){
     document.documentElement.lang = curLang;
@@ -1878,11 +1549,8 @@ var I18N = {
 
     $$("[data-i18n]").forEach(function(el){ el.textContent = t(el.getAttribute("data-i18n")); });
     $$("[data-i18n-html]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-i18n-html")); });
-    $$("[data-i18n-ph]").forEach(function(el){ el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph"))); });
-
     $$("[data-lang]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-lang") === curLang ? "true" : "false"); });
 
-    // 가격 표기
     var ko = curLang === "ko";
     $$("[data-price-num]").forEach(function(el){ var k = el.getAttribute("data-price-num"); if(MENUS[k]) el.textContent = ko ? MENUS[k].pnum.ko : MENUS[k].pnum.intl; });
     $$("[data-price-unit]").forEach(function(el){ el.textContent = ko ? "원" : ""; el.style.display = ko ? "" : "none"; });
@@ -1891,58 +1559,67 @@ var I18N = {
     $$("[data-price-addon]").forEach(function(el){ var k = el.getAttribute("data-price-addon"); if(MENUS[k]) el.textContent = MENUS[k].price[curLang]; });
     $$("[data-price-text]").forEach(function(el){ var k = el.getAttribute("data-price-text"); if(MENUS[k]) el.textContent = MENUS[k].price[curLang]; });
 
-    // 동적 문구
     var hoursTop = $("#hoursTop");
-    if(hoursTop) hoursTop.textContent = has(CONFIG.SERVICE_HOURS) ? t("hours.top.set", { hours: hoursRaw() }) : t("hours.top.default");
-    if(chatBadge){
-      chatBadge.textContent = HAS_SUPABASE ? t("chat.badge.live") : t("chat.badge.demo");
-      chatBadge.className = "chat-badge " + (HAS_SUPABASE ? "live" : "demo");
-    }
-    if(chatModeBanner){
-      chatModeBanner.textContent = HAS_SUPABASE ? t("chat.mode.live") : t("chat.mode.demo");
-      chatModeBanner.className = "mode-banner " + (HAS_SUPABASE ? "live" : "demo");
-    }
-    body.classList.toggle("is-live", HAS_SUPABASE);
+    if(hoursTop) hoursTop.textContent = has(CONFIG.SERVICE_HOURS) ? t("hours.top.set", { hours: trim(CONFIG.SERVICE_HOURS) }) : t("hours.top.default");
 
-    // 환영 버블(대화가 아직 없을 때만) 언어 갱신
-    var welcome = chatLog ? chatLog.querySelector('[data-role="welcome"]') : null;
-    if(welcome && chatLog.children.length === 1) welcome.textContent = t("chat.welcome");
-
-    syncMenu();
+    syncCard();
   }
 
   function setLang(lang){
     if(!I18N[lang]) return;
     curLang = lang;
-    if(toastEl) toastEl.classList.remove("show");
     try{ localStorage.setItem("onwol_lang", lang); } catch(err){}
     applyI18n();
   }
 
-  /* ---------- 메뉴 선택 동기화 ---------- */
+  /* ---------- 텔레그램 상담 카드 ---------- */
   function getSelectedMenu(){
-    var checked = chatForm ? chatForm.querySelector('input[name="menu"]:checked') : null;
+    var checked = document.querySelector('#chatMenuChips input[name="menu"]:checked');
     return checked ? checked.value : "taro";
   }
-  function syncMenu(){
+  function pick(row){
+    if(!row) return "";
+    return row[curLang] || row.ko || "";
+  }
+  function syncCard(){
     var key = getSelectedMenu(), m = MENUS[key];
     if(!m) return;
-    if(timeUnknown && birthTime){ if(timeUnknown.checked){ birthTime.value = ""; birthTime.disabled = true; } else { birthTime.disabled = false; } }
-    if(questionReq) questionReq.textContent = m.questionRequired ? t("chat.lbl.questionOpt") : t("chat.lbl.questionSub");
-    if(questionInput){
-      questionInput.placeholder = t("ph.question." + key) || t("ph.question.taro");
+
+    var selName = $("#tgSelName"), selPrice = $("#tgSelPrice"), selDesc = $("#tgSelDesc");
+    if(selName) selName.textContent = pick(MENU_NAMES[key]);
+    if(selDesc) selDesc.textContent = pick(MENU_DESC[key]);
+    if(selPrice) selPrice.textContent = m.price[curLang];
+
+    var amtKo = $("#tgAmountKo"), amtIntl = $("#tgAmountIntl");
+    if(amtKo) amtKo.textContent = m.price.ko;
+    if(amtIntl) amtIntl.textContent = m.price.en;
+
+    var bank = $("#tgBank");
+    if(bank) bank.textContent = trim(CONFIG.PAY_BANK_TEXT);
+
+    var noteKo = $("#tgPayNoteKo");
+    if(noteKo) noteKo.textContent = m.sub ? t("pay.noteSub") : t("pay.note");
+    var noteIntl = $("#tgPayNoteIntl");
+    if(noteIntl) noteIntl.textContent = m.sub ? t("pay.noteIntlSub") : t("pay.noteIntl");
+
+    var payBtn = $("#tgPayBtn");
+    if(payBtn){
+      var link = trim(m.sub ? (has(CONFIG.GLOBAL_SUB_LINK) ? CONFIG.GLOBAL_SUB_LINK : CONFIG.GLOBAL_PAY_LINK) : CONFIG.GLOBAL_PAY_LINK);
+      if(link) payBtn.setAttribute("href", link);
+      payBtn.textContent = t(m.sub ? "pay.bmcSubBtn" : "pay.bmcBtn", { price: m.price[curLang] });
     }
-    if(depositorInput) depositorInput.placeholder = t("ph.depositor");
-    var isSub = !!m.sub;
-    if(emailField) emailField.hidden = !isSub;
-    if(photoField) photoField.hidden = isSub;
+
+    $$("[data-tg-link]").forEach(function(a){
+      if(has(CONFIG.TELEGRAM_BOT_URL)) a.setAttribute("href", trim(CONFIG.TELEGRAM_BOT_URL));
+    });
   }
 
   function selectMenu(key){
     if(!MENUS[key]) return;
-    var input = chatForm ? chatForm.querySelector('input[name="menu"][value="' + key + '"]') : null;
+    var input = document.querySelector('#chatMenuChips input[name="menu"][value="' + key + '"]');
     if(input){ input.checked = true; }
-    syncMenu();
+    syncCard();
+    var chatPanel = $("#chatPanel");
     if(chatPanel){
       chatPanel.classList.remove("flash");
       void chatPanel.offsetWidth;
@@ -1952,388 +1629,7 @@ var I18N = {
     if(chat) chat.scrollIntoView({ behavior:"smooth", block:"start" });
   }
 
-  function showErr(msg){
-    chatStatus.textContent = msg;
-    chatStatus.classList.add("err");
-  }
-  function clearErr(){
-    chatStatus.textContent = "";
-    chatStatus.classList.remove("err");
-    $$(".input.invalid").forEach(function(el){ el.classList.remove("invalid"); });
-  }
-
-  /* ---------- 채팅 로그 ---------- */
-  function scrollChat(){ if(chatLog) chatLog.scrollTop = chatLog.scrollHeight; }
-  function resetChatLog(){
-    if(!chatLog) return;
-    chatLog.innerHTML = "";
-    var w = document.createElement("div");
-    w.className = "bubble bot";
-    w.setAttribute("data-role", "welcome");
-    w.textContent = t("chat.welcome");
-    chatLog.appendChild(w);
-    scrollChat();
-  }
-  function addBubble(kind, text, role){
-    if(!chatLog) return null;
-    var el = document.createElement("div");
-    el.className = "bubble " + kind;
-    if(role) el.setAttribute("data-role", role);
-    el.textContent = text;
-    chatLog.appendChild(el);
-    scrollChat();
-    return el;
-  }
-
-  /* ---------- 날짜/요약 ---------- */
-  function formatBirth(){
-    var d = trim(birthDate.value);
-    if(!d) return "";
-    var calKey = calType && calType.value === "lunar" ? "cal.short.lunar" : "cal.short.solar";
-    var tm = trim(birthTime.value);
-    var unk = !tm || (timeUnknown && timeUnknown.checked);
-    return d + " (" + t(calKey) + " · " + (unk ? t("sum.unknown") : tm) + ")";
-  }
-  function buildSummary(key, m, data){
-    var lines = [t("sum.header")];
-    lines.push("· " + t("sum.menu") + ": " + MENU_NAMES[key][curLang] + " (" + m.price[curLang] + ")");
-    lines.push("· " + t("sum.birth") + ": " + (data.birth || t("sum.none")));
-    if(data.email) lines.push("· " + t("sum.email") + ": " + data.email);
-    lines.push("· " + t("sum.question") + ": " + (data.question || t("sum.none")));
-    lines.push("· " + t("sum.depositor") + ": " + data.depositor);
-    lines.push("· " + t("sum.photo") + ": " + (data.photoName || t("sum.none")));
-    return lines.join("\n");
-  }
-  function collect(key, m){
-    var d = {
-      birth: formatBirth(),
-      question: trim(questionInput.value),
-      email: m.sub ? trim(emailInput.value) : "",
-      depositor: trim(depositorInput.value),
-      photoName: (photoFile && !m.sub) ? photoFile.name : "",
-      birthDate: trim(birthDate.value),
-      cal: (calType && calType.value === "lunar") ? "lunar" : "solar",
-      time: (timeUnknown && timeUnknown.checked) ? "" : trim(birthTime.value)
-    };
-    d.birthCompact = d.birthDate ? (d.birthDate + "/" + d.cal + "/" + (d.time || "?")) : "";
-    return d;
-  }
-  function validate(key, m){
-    if(m.birthRequired && !trim(birthDate.value)){ birthDate.classList.add("invalid"); birthDate.focus(); return t("err.birth"); }
-    if(m.questionRequired && !trim(questionInput.value)){ questionInput.classList.add("invalid"); questionInput.focus(); return t("err.question"); }
-    if(m.sub){
-      var em = trim(emailInput.value);
-      if(!em || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ emailInput.classList.add("invalid"); emailInput.focus(); return t("err.email"); }
-    }
-    if(!trim(depositorInput.value)){ depositorInput.classList.add("invalid"); depositorInput.focus(); return t("err.depositor"); }
-    if(!consentInput.checked){ consentInput.focus(); return t("err.consent"); }
-    return "";
-  }
-
-  /* ---------- 사진 인코딩(라이브 모드용, 최대 720px JPEG dataURL) ---------- */
-  function encodePalmPhoto(file){
-    return new Promise(function(resolve){
-      try{
-        var reader = new FileReader();
-        reader.onload = function(){
-          var img = new Image();
-          img.onload = function(){
-            try{
-              var attempts = [[720, 0.72], [520, 0.6]];
-              var out = null;
-              for(var i=0;i<attempts.length;i++){
-                var max = attempts[i][0], q = attempts[i][1];
-                var w = img.width, h = img.height;
-                if(w > max || h > max){ var s = Math.min(max / w, max / h); w = Math.round(w * s); h = Math.round(h * s); }
-                var cv = document.createElement("canvas"); cv.width = w; cv.height = h;
-                cv.getContext("2d").drawImage(img, 0, 0, w, h);
-                out = cv.toDataURL("image/jpeg", q);
-                if(out.length <= 380000) break;
-              }
-              resolve(out && out.length <= 380000 ? out : null);
-            }catch(err){ resolve(null); }
-          };
-          img.onerror = function(){ resolve(null); };
-          img.src = reader.result;
-        };
-        reader.onerror = function(){ resolve(null); };
-        reader.readAsDataURL(file);
-      }catch(err){ resolve(null); }
-    });
-  }
-
-  /* ---------- Supabase REST (테이블: counseling_sessions / counseling_messages) ---------- */
-  function sbUrl(path){ return String(CONFIG.SUPABASE_URL).replace(/\/+$/, "") + path; }
-  function sbHeaders(token, extra){
-    var h = {
-      "apikey": CONFIG.SUPABASE_ANON_KEY,
-      "Authorization": "Bearer " + CONFIG.SUPABASE_ANON_KEY,
-      "Content-Type": "application/json",
-      "Accept": "application/json",
-      "x-session-token": token
-    };
-    if(extra){ for(var k in extra) h[k] = extra[k]; }
-    return h;
-  }
-  function createSession(payload, token){
-    return fetch(sbUrl("/rest/v1/counseling_sessions"), {
-      method: "POST",
-      headers: sbHeaders(token, { "Prefer": "return=representation" }),
-      body: JSON.stringify(payload)
-    }).then(function(res){
-      if(!res.ok) throw new Error("session HTTP " + res.status);
-      return res.json();
-    }).then(function(rows){
-      if(!rows || !rows.length) throw new Error("session empty");
-      return rows[0];
-    });
-  }
-  function postCustomerMessage(sessionId, token, bodyText){
-    return fetch(sbUrl("/rest/v1/counseling_messages"), {
-      method: "POST",
-      headers: sbHeaders(token, { "Prefer": "return=minimal" }),
-      body: JSON.stringify({ session_id: sessionId, role: "customer", body: bodyText })
-    }).then(function(res){ if(!res.ok) throw new Error("message HTTP " + res.status); return true; });
-  }
-  function fetchSessionMessages(sessionId, token){
-    var q = "/rest/v1/counseling_messages?session_id=eq." + encodeURIComponent(sessionId) +
-            "&select=id,role,body,created_at&order=id.asc";
-    return fetch(sbUrl(q), { method: "GET", headers: sbHeaders(token) })
-      .then(function(res){ if(!res.ok) throw new Error("poll HTTP " + res.status); return res.json(); });
-  }
-  function randomToken(){
-    var bytes = new Uint8Array(24);
-    if(window.crypto && window.crypto.getRandomValues){ window.crypto.getRandomValues(bytes); }
-    else { for(var i=0;i<bytes.length;i++) bytes[i] = Math.floor(Math.random() * 256); }
-    var out = "";
-    for(var j=0;j<bytes.length;j++) out += ("0" + bytes[j].toString(16)).slice(-2);
-    return out; // 48 hex chars
-  }
-
-  function stopPolling(){
-    if(state.pollTimer){ clearInterval(state.pollTimer); state.pollTimer = null; }
-  }
-  function startPolling(session){
-    stopPolling();
-    state.pollTimer = setInterval(function(){ pollOnce(session); }, 4000);
-    pollOnce(session);
-  }
-  function pollOnce(session){
-    if(!state.activeSession || state.activeSession.id !== session.id) return;
-    fetchSessionMessages(session.id, session.token).then(function(rows){
-      if(!state.activeSession || state.activeSession.id !== session.id) return;
-      (rows || []).forEach(function(row){
-        var id = Number(row.id);
-        if(id > session.lastId){
-          session.lastId = id;
-          if(row.role !== "customer"){ addBubble("bot", String(row.body || "")); }
-        }
-      });
-    }).catch(function(){ /* 조용히 다음 폴링에서 재시도 */ });
-  }
-
-  /* ---------- 입금 안내 패널 ---------- */
-  function renderPayPanel(key, m, data, sessionId){
-    if(!payPanel) return;
-    var ko = curLang === "ko";
-    var price = m.price[curLang];
-    var html = '<h4>💳 ' + escapeHtml(t("pay.title")) + '</h4>';
-    html += '<div class="pay-row"><span>' + escapeHtml(t("pay.amount")) + '</span><strong>' + escapeHtml(price) + '</strong></div>';
-    html += '<div class="pay-row"><span>' + escapeHtml(t("pay.depositor")) + '</span><strong>' + escapeHtml(data.depositor) + '</strong></div>';
-
-    var actions = "";
-    var bank = trim(CONFIG.PAY_BANK_TEXT);
-    var payLink = trim(CONFIG.PAY_LINK);
-    var globalLink = trim(CONFIG.GLOBAL_PAY_LINK);
-    var subLink = trim(CONFIG.SUB_PAY_LINK);
-    var globalSubLink = trim(CONFIG.GLOBAL_SUB_LINK);
-
-    if(ko){
-      if(m.sub){
-        var sl = subLink || payLink;
-        if(sl) actions += '<a class="btn btn-gold" href="' + escapeHtml(sl) + '" target="_blank" rel="noopener">' + escapeHtml(t("pay.subLinkBtn")) + '</a>';
-        else actions += "";
-      } else {
-        if(bank) html += '<div class="pay-bank">' + escapeHtml(bank) + '</div>';
-        if(payLink) actions += '<a class="btn btn-gold" href="' + escapeHtml(payLink) + '" target="_blank" rel="noopener">' + escapeHtml(t("pay.linkBtn")) + '</a>';
-      }
-    } else {
-      var gl = m.sub ? (globalSubLink || globalLink) : globalLink;
-      if(gl){
-        var btnLabel = m.sub ? t("pay.globalBtn", { price: price }) : t("pay.globalBtn", { price: price });
-        actions += '<a class="btn btn-gold" href="' + escapeHtml(gl) + '" target="_blank" rel="noopener">' + escapeHtml(btnLabel) + '</a>';
-      }
-    }
-    if(!actions && !(ko && !m.sub && bank)){
-      html += '<p class="pay-note" style="margin-top:8px">' + escapeHtml(t("pay.unset")) + '</p>';
-    }
-    if(actions) html += '<div class="pay-actions">' + actions + '</div>';
-    html += '<p class="pay-note">' + escapeHtml(m.sub ? t("pay.noteSub") : t("pay.note")) + '</p>';
-    payPanel.innerHTML = html;
-    payPanel.hidden = false;
-  }
-
-  /* ---------- 제출 ---------- */
-  function submitDemo(key, m, data){
-    state.demoBusy = true;
-    resetChatLog();
-    addBubble("sys warn", t("chat.sys.demo"));
-    addBubble("client", buildSummary(key, m, data));
-    setTimeout(function(){
-      addBubble("bot", t("chat.demoReply." + key));
-      state.demoBusy = false;
-    }, 520);
-    if(chatReset) chatReset.hidden = false;
-    toast(t("toast.sentDemo"));
-  }
-
-  function submitLive(key, m, data){
-    var token = randomToken();
-    var photoData = null;
-    var p = photoFile && !m.sub ? encodePalmPhoto(photoFile.raw).then(function(d){ photoData = d; if(!d && photoFile){ toast(t("toast.photoBad")); } }) : Promise.resolve();
-    return p.then(function(){
-      var payload = {
-        session_token: token,
-        channel: "web",
-        lang: curLang,
-        currency: curLang === "ko" ? "KRW" : "USD",
-        menu: key,
-        subscription: m.sub || null,
-        delivery: m.sub ? "email" : null,
-        price_krw: PRICE_KRW[key],
-        price_usd: PRICE_USD[key],
-        birth: data.birthCompact || null,
-        question: data.question || null,
-        email: m.sub ? data.email : null,
-        depositor: data.depositor,
-        photo_name: data.photoName || null,
-        photo_data: photoData || null,
-        status: "awaiting_payment"
-      };
-      return createSession(payload, token);
-    }).then(function(row){
-      var session = { id: row.id, token: token, lastId: 0 };
-      state.activeSession = session;
-      return postCustomerMessage(session.id, token, buildSummary(key, m, data)).then(function(){ return session; });
-    }).then(function(session){
-      resetChatLog();
-      addBubble("sys ok", t("chat.sys.live", { id: String(session.id).slice(0, 8).toUpperCase() }));
-      addBubble("client", buildSummary(key, m, data));
-      renderPayPanel(key, m, data, session.id);
-      if(chatForm) chatForm.classList.add("is-hidden");
-      if(chatReset) chatReset.hidden = false;
-      toast(t("toast.sentLive"));
-      startPolling(session);
-    });
-  }
-
-  function handleSubmit(){
-    if(state.busy) return;
-    var key = getSelectedMenu(), m = MENUS[key];
-    var err = validate(key, m);
-    if(err){ showErr(err); toast(err); return; }
-    clearErr();
-    var data = collect(key, m);
-    state.busy = true;
-    if(chatSend) chatSend.disabled = true;
-    try{
-      if(HAS_SUPABASE){
-        submitLive(key, m, data).catch(function(){ showErr(t("err.live")); toast(t("err.live")); })
-          .then(function(){ state.busy = false; if(chatSend) chatSend.disabled = false; });
-      } else {
-        submitDemo(key, m, data);
-        state.busy = false;
-        if(chatSend) chatSend.disabled = false;
-      }
-    }catch(e){
-      state.busy = false;
-      if(chatSend) chatSend.disabled = false;
-      showErr(t("err.live"));
-    }
-  }
-
-  function resetAll(){
-    stopPolling();
-    state.activeSession = null;
-    state.demoBusy = false;
-    photoFile = null;
-    if(chatForm){
-      chatForm.reset();
-      chatForm.classList.remove("is-hidden");
-    }
-    if(palmPhotoName) palmPhotoName.textContent = "";
-    if(payPanel){ payPanel.hidden = true; payPanel.innerHTML = ""; }
-    if(chatReset) chatReset.hidden = true;
-    if(consentInput) consentInput.checked = false;
-    if(timeUnknown) timeUnknown.checked = false;
-    if(birthTime) birthTime.disabled = false;
-    clearErr();
-    resetChatLog();
-    syncMenu();
-    toast(t("toast.reset"));
-  }
-
-  /* ---------- 텔레그램 봇 버튼 ---------- */
-  function openTelegram(){
-    if(has(CONFIG.TELEGRAM_BOT_URL)){
-      window.open(CONFIG.TELEGRAM_BOT_URL, "_blank", "noopener");
-    } else {
-      toast(t("toast.tg"));
-    }
-  }
-
-  /* ---------- 이벤트 ---------- */
-  document.addEventListener("click", function(e){
-    var langBtn = e.target.closest ? e.target.closest("[data-lang]") : null;
-    if(langBtn){ setLang(langBtn.getAttribute("data-lang")); return; }
-
-    var sm = e.target.closest ? e.target.closest("[data-select-menu]") : null;
-    if(sm){ e.preventDefault(); selectMenu(sm.getAttribute("data-select-menu")); return; }
-  });
-
-  var heroWebBtn = $("#heroWebBtn");
-  if(heroWebBtn) heroWebBtn.addEventListener("click", function(){
-    var chat = document.getElementById("chat");
-    if(chat) chat.scrollIntoView({ behavior:"smooth", block:"start" });
-  });
-  var heroTgBtn = $("#heroTgBtn");
-  if(heroTgBtn) heroTgBtn.addEventListener("click", openTelegram);
-  var stickyBtn = $("#stickyBtn"), stickyCta = $("#stickyCta");
-  if(stickyBtn) stickyBtn.addEventListener("click", function(){
-    var chat = document.getElementById("chat");
-    if(chat) chat.scrollIntoView({ behavior:"smooth", block:"start" });
-  });
-
-  if(chatForm){
-    chatForm.addEventListener("submit", function(e){ e.preventDefault(); handleSubmit(); });
-    chatForm.addEventListener("change", function(e){
-      if(e.target && e.target.name === "menu"){ clearErr(); syncMenu(); }
-    });
-  }
-  if(chatReset) chatReset.addEventListener("click", resetAll);
-
-  [birthDate, calType, birthTime, questionInput, emailInput, depositorInput].forEach(function(el){
-    if(!el) return;
-    el.addEventListener("input", function(){ el.classList.remove("invalid"); if(chatStatus.textContent) clearErr(); });
-  });
-  if(timeUnknown) timeUnknown.addEventListener("change", syncMenu);
-  if(consentInput) consentInput.addEventListener("change", clearErr);
-
-  if(palmPhoto) palmPhoto.addEventListener("change", function(){
-    var f = palmPhoto.files && palmPhoto.files[0];
-    photoFile = null;
-    if(palmPhotoName) palmPhotoName.textContent = "";
-    if(!f) return;
-    if(!/^image\//i.test(f.type) || f.size > 8 * 1024 * 1024){
-      palmPhoto.value = "";
-      toast(t("toast.photoBig"));
-      return;
-    }
-    photoFile = { name: f.name, size: f.size, raw: f };
-    if(palmPhotoName) palmPhotoName.textContent = t("photo.selected", { name: f.name });
-  });
-
-  /* ---------- 미리보기 탭 ---------- */
+  /* ---------- 샘플 탭 ---------- */
   var tabReunion = $("#tab-reunion"), tabDivorce = $("#tab-divorce");
   var panelReunion = $("#panel-reunion"), panelDivorce = $("#panel-divorce");
   function selectTab(which){
@@ -2346,12 +1642,27 @@ var I18N = {
   if(tabReunion) tabReunion.addEventListener("click", function(){ selectTab("reunion"); });
   if(tabDivorce) tabDivorce.addEventListener("click", function(){ selectTab("divorce"); });
 
-  /* ---------- 스티키 CTA 숨김(채팅 패널 보일 때) ---------- */
-  if(stickyCta && "IntersectionObserver" in window && chatPanel){
+  /* ---------- 이벤트 ---------- */
+  document.addEventListener("click", function(e){
+    var langBtn = e.target.closest ? e.target.closest("[data-lang]") : null;
+    if(langBtn){ setLang(langBtn.getAttribute("data-lang")); return; }
+
+    var sm = e.target.closest ? e.target.closest("[data-select-menu]") : null;
+    if(sm){ e.preventDefault(); selectMenu(sm.getAttribute("data-select-menu")); return; }
+  });
+
+  var chips = $("#chatMenuChips");
+  if(chips) chips.addEventListener("change", function(e){
+    if(e.target && e.target.name === "menu") syncCard();
+  });
+
+  /* ---------- 스티키 CTA 숨김(상담 카드 보일 때) ---------- */
+  var stickyCta = $("#stickyCta"), chatPanelEl = $("#chatPanel");
+  if(stickyCta && "IntersectionObserver" in window && chatPanelEl){
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(en){ stickyCta.classList.toggle("hidden", en.isIntersecting); });
     }, { threshold: 0.2 });
-    io.observe(chatPanel);
+    io.observe(chatPanelEl);
   }
 
   /* ---------- 초기화 ---------- */
@@ -2360,8 +1671,6 @@ var I18N = {
     if(saved && I18N[saved]) curLang = saved;
   }catch(err){}
   applyI18n();
-  resetChatLog();
-  syncMenu();
 })();
 </script>
 </body>
